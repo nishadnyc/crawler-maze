@@ -1,27 +1,27 @@
 # Crawler trap traffic report
 
-_Built from 10895 log files. Window: 2026-11-22 03:45 to 2026-12-18 20:45 UTC (641.0 h)._
+_Built from 10967 log files. Window: 2026-11-22 03:45 to 2026-12-19 00:06 UTC (644.4 h)._
 
 | Metric | Value |
 | --- | ---: |
-| Logged hits | 7,887,088 |
-| Bot-labelled hits | 2,797,729 (35.5%) |
-| Distinct IPs | 27,692 |
-| /16 ranges | 3,029 |
-| Hostnames seen | 4,709 |
-| Ban entries | 5,288 |
-| Requests logged during bans | 4,359,925 |
+| Logged hits | 7,918,385 |
+| Bot-labelled hits | 2,814,970 (35.5%) |
+| Distinct IPs | 27,803 |
+| /16 ranges | 3,067 |
+| Hostnames seen | 4,761 |
+| Ban entries | 5,316 |
+| Requests logged during bans | 4,388,876 |
 
 ## Traffic mix
 
 | Source | Hits | Share |  |
 | --- | ---: | ---: | --- |
-| non-bot user agents | 5,089,359 | 64.5% | `████████████████████` |
-| OAI-SearchBot | 799,203 | 10.1% | `███` |
-| Applebot | 718,601 | 9.1% | `███` |
-| ClaudeBot | 681,710 | 8.6% | `███` |
-| GPTBot | 400,591 | 5.1% | `██` |
-| Meta-ExternalAgent | 196,902 | 2.5% | `█` |
+| non-bot user agents | 5,103,415 | 64.5% | `████████████████████` |
+| OAI-SearchBot | 803,581 | 10.1% | `███` |
+| Applebot | 725,410 | 9.2% | `███` |
+| ClaudeBot | 683,874 | 8.6% | `███` |
+| GPTBot | 402,283 | 5.1% | `██` |
+| Meta-ExternalAgent | 199,100 | 2.5% | `█` |
 | Googlebot | 372 | 0.0% | `█` |
 | MJ12bot | 186 | 0.0% | `█` |
 | l9scan | 128 | 0.0% | `█` |
@@ -35,7 +35,7 @@ Day = the date in the log filename (server-local day), newest first.
 
 | Day | Hits | OAI-SearchBot | Applebot | ClaudeBot | other bots | non-bot | IPs | During bans |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-18 | 131,125 | 22,428 | 25,812 | 11,585 | 17,851 | 53,449 | 4,092 | 72,715 |
+| 2026-12-18 | 162,422 | 26,806 | 32,621 | 13,749 | 21,741 | 67,505 | 4,273 | 101,666 |
 | 2026-12-17 | 198,108 | 33,316 | 45,247 | 15,102 | 25,605 | 78,838 | 3,765 | 114,212 |
 | 2026-12-16 | 189,667 | 33,785 | 44,071 | 15,353 | 26,754 | 69,704 | 3,729 | 133,417 |
 | 2026-12-15 | 202,236 | 33,751 | 44,114 | 14,922 | 23,189 | 86,260 | 3,719 | 200,689 |
@@ -70,12 +70,12 @@ Day = the date in the log filename (server-local day), newest first.
 
 | Source | Served | During bans | Received | Share | % of requests banned |  |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| non-bot | 5,089,359 | 907,271 | 5,996,630 | 49.0% | 15.1% | `████████████████████` |
-| GPTBot | 400,591 | 1,625,142 | 2,025,733 | 16.5% | 80.2% | `███████` |
-| Applebot | 718,601 | 1,074,524 | 1,793,125 | 14.6% | 59.9% | `██████` |
-| OAI-SearchBot | 799,203 | 620,283 | 1,419,486 | 11.6% | 43.7% | `█████` |
-| ClaudeBot | 681,710 | 132,337 | 814,047 | 6.6% | 16.3% | `███` |
-| Meta-ExternalAgent | 196,902 | 368 | 197,270 | 1.6% | 0.2% | `█` |
+| non-bot | 5,103,415 | 918,955 | 6,022,370 | 48.9% | 15.3% | `████████████████████` |
+| GPTBot | 402,283 | 1,635,666 | 2,037,949 | 16.6% | 80.3% | `███████` |
+| Applebot | 725,410 | 1,077,386 | 1,802,796 | 14.6% | 59.8% | `██████` |
+| OAI-SearchBot | 803,581 | 624,164 | 1,427,745 | 11.6% | 43.7% | `█████` |
+| ClaudeBot | 683,874 | 132,337 | 816,211 | 6.6% | 16.2% | `███` |
+| Meta-ExternalAgent | 199,100 | 368 | 199,468 | 1.6% | 0.2% | `█` |
 | Googlebot | 372 | 0 | 372 | 0.0% | 0.0% | `█` |
 | MJ12bot | 186 | 0 | 186 | 0.0% | 0.0% | `█` |
 | l9scan | 128 | 0 | 128 | 0.0% | 0.0% | `█` |
@@ -89,11 +89,11 @@ Day = the date in the log filename (server-local day), newest first.
 
 | Bot | Served req/min | Incl. banned req/min | IPs | Single-use IPs | Median IP lifetime (h) | Longest (h) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| OAI-SearchBot | 20.8 | 36.9 | 297 | 12 | 639.5 | 640.5 |
-| Applebot | 19.7 | 49.3 | 4,206 | 0 | 374.9 | 603.9 |
-| ClaudeBot | 17.7 | 21.2 | 108 | 5 | 5.1 | 562.6 |
-| GPTBot | 10.4 | 52.7 | 708 | 90 | 407.3 | 640.5 |
-| Meta-ExternalAgent | 8.5 | 8.5 | 75 | 0 | 375.6 | 385.3 |
+| OAI-SearchBot | 20.8 | 37.0 | 297 | 12 | 642.7 | 643.7 |
+| Applebot | 19.8 | 49.2 | 4,206 | 1 | 378.9 | 525.3 |
+| ClaudeBot | 17.7 | 21.1 | 108 | 5 | 5.0 | 575.1 |
+| GPTBot | 10.4 | 52.7 | 709 | 88 | 385.2 | 643.7 |
+| Meta-ExternalAgent | 8.5 | 8.6 | 75 | 0 | 378.9 | 388.7 |
 | Googlebot | 0.0 | 0.0 | 11 | 8 | 0.0 | 91.1 |
 | MJ12bot | 0.0 | 0.0 | 57 | 45 | 0.0 | 176.9 |
 | l9scan | 2.5 | 2.5 | 4 | 4 | 0.0 | 0.0 |
@@ -109,16 +109,16 @@ Day = the date in the log filename (server-local day), newest first.
 | 2026-12-15 | 257 (+1) | 2093 (+0) | 58 (+42) | 264 (+3) | 58 (+0) | - | 8 (+7) | - | - |
 | 2026-12-16 | 257 (+0) | 2241 (+0) | 10 (+4) | 249 (+6) | 52 (+0) | - | 9 (+7) | - | - |
 | 2026-12-17 | 257 (+1) | 2076 (+0) | 8 (+4) | 261 (+1) | 42 (+0) | - | 7 (+3) | - | - |
-| 2026-12-18 | 257 (+1) | 2394 (+1) | 6 (+4) | 282 (+3) | 50 (+0) | - | 5 (+4) | - | - |
+| 2026-12-18 | 257 (+1) | 2447 (+1) | 8 (+4) | 271 (+4) | 50 (+0) | - | 5 (+4) | - | - |
 
 **Bans.** A median gap equal to the ban length means the source is re-banned the moment each ban expires.
 
 | Bot | Bans | By kind | Median gap between bans (s) | Busiest hour (UTC) | Ban length |
 | --- | ---: | --- | ---: | ---: | --- |
-| non-bot | 1,452 | ip 1362, subnet 45, group 43, agent 2 | 561 | 04:00 | 10 min |
-| OAI-SearchBot | 1,345 | ip 1330, subnet 7, group 6, agent 2 | 2336 | 04:00 | 10 min |
-| Applebot | 1,275 | ip 1239, group 18, subnet 18 | 600 | 04:00 | 10 min |
-| GPTBot | 1,067 | ip 1024, group 21, subnet 21, agent 1 | 1200 | 04:00 | 10 min |
+| non-bot | 1,465 | ip 1375, subnet 45, group 43, agent 2 | 566 | 04:00 | 10 min |
+| OAI-SearchBot | 1,349 | ip 1334, subnet 7, group 6, agent 2 | 2332 | 04:00 | 10 min |
+| Applebot | 1,281 | ip 1245, group 18, subnet 18 | 600 | 04:00 | 10 min |
+| GPTBot | 1,072 | ip 1029, group 21, subnet 21, agent 1 | 1200 | 04:00 | 10 min |
 | Reflectionbot | 76 | ip 70, group 3, subnet 3 | 1952 | 04:00 | 10 min |
 | ClaudeBot | 73 | ip 48, subnet 12, group 11, agent 2 | 7726 | 04:00 | 10 min |
 
@@ -126,10 +126,10 @@ Day = the date in the log filename (server-local day), newest first.
 
 | Bot | Content requests | Sections | Top-4 share | Evenness | Top sections |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Applebot | 554,716 | 39 | 96.3% | 0.09 | learn 531,605, knowledge-base 942, blog 903, help-centre 862 |
-| ClaudeBot | 523,878 | 40 | 84.6% | 0.34 | learn 402,929, tutorials 16,069, developers 13,340, docs 10,770 |
-| GPTBot | 265,636 | 40 | 91.9% | 0.17 | learn 240,979, about 1,238, blog 1,163, testimonials 710 |
-| Meta-ExternalAgent | 196,752 | 40 | 85.2% | 0.28 | learn 164,170, about 1,364, api 1,010, support 1,001 |
+| Applebot | 561,235 | 39 | 96.3% | 0.09 | learn 537,809, knowledge-base 958, blog 912, help-centre 873 |
+| ClaudeBot | 525,539 | 40 | 84.6% | 0.34 | learn 404,355, tutorials 16,090, developers 13,359, docs 10,787 |
+| GPTBot | 267,089 | 40 | 91.9% | 0.17 | learn 242,228, about 1,250, blog 1,165, testimonials 712 |
+| Meta-ExternalAgent | 198,950 | 40 | 85.1% | 0.28 | learn 165,943, about 1,383, api 1,031, support 1,013 |
 | Googlebot | 282 | 11 | 95.4% | 0.22 | learn 255, secrets.json 7, config.yaml 4, config.yml 3 |
 | l9scan | 112 | 25 | 25.0% | 0.98 | api 12, graphql 8, console 4, server 4 |
 
@@ -137,10 +137,10 @@ Day = the date in the log filename (server-local day), newest first.
 
 | Bot | Topic requests | Topics | Top-4 share | Evenness | Top topics |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Applebot | 531,605 | 100 | 5.5% | 1.00 | cryptocurrency-and-blockchain 7,470, physics-chemistry-biology 7,407, science-explained 7,253, sleep-improvement 7,146 |
-| ClaudeBot | 402,933 | 46 | 60.0% | 0.65 | python-programming 101,036, javascript 57,732, debugging-code 57,578, no-code-low-code 25,477 |
-| GPTBot | 240,988 | 100 | 9.0% | 0.99 | data-privacy 9,827, mobile-app-development 5,459, baking-and-cuisines 3,195, relationships-and-communication 3,170 |
-| Meta-ExternalAgent | 164,170 | 100 | 4.4% | 1.00 | python-programming 1,824, literature 1,803, science-explained 1,787, physics-chemistry-biology 1,787 |
+| Applebot | 537,809 | 100 | 5.5% | 1.00 | cryptocurrency-and-blockchain 7,500, physics-chemistry-biology 7,455, science-explained 7,363, sleep-improvement 7,298 |
+| ClaudeBot | 404,359 | 46 | 59.9% | 0.65 | python-programming 101,196, javascript 57,899, debugging-code 57,737, no-code-low-code 25,581 |
+| GPTBot | 242,237 | 100 | 9.0% | 0.99 | data-privacy 9,837, mobile-app-development 5,466, baking-and-cuisines 3,206, relationships-and-communication 3,187 |
+| Meta-ExternalAgent | 165,943 | 100 | 4.4% | 1.00 | python-programming 1,843, literature 1,826, science-explained 1,802, physics-chemistry-biology 1,799 |
 | Googlebot | 255 | 89 | 11.0% | 0.97 | no-code-low-code 8, ai-agents 7, philosophy 7, web-development 6 |
 | MJ12bot | 44 | 17 | 68.2% | 0.79 | ai-agents 13, ai-automation 11, machine-learning 4, microsoft-azure 2 |
 
@@ -150,11 +150,11 @@ Requests at each step of the discovery path; the percentage is the share of the 
 
 | Bot | robots.txt | sitemap.xml | Homepage | Section pages | /learn/ pages | Clicked | Direct |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| OAI-SearchBot | 799,203 | 0 (0.0%) | 0 (0%) | 0 (0%) | 0 (0%) | 1 (0.0%) | 799,202 (100.0%) |
-| Applebot | 154,084 | 536 (0.3%) | 9,265 (1728.5%) | 23,111 (249.4%) | 531,605 (2300.2%) | 0 (0.0%) | 718,601 (100.0%) |
-| ClaudeBot | 102,124 | 52,903 (51.8%) | 2,805 (5.3%) | 120,949 (4311.9%) | 402,929 (333.1%) | 0 (0.0%) | 681,710 (100.0%) |
-| GPTBot | 1 | 134,429 (13442900.0%) | 392 (0.3%) | 24,657 (6290.1%) | 240,979 (977.3%) | 231,043 (57.7%) | 169,548 (42.3%) |
-| Meta-ExternalAgent | 0 | 12 (0%) | 138 (1150.0%) | 32,582 (23610.1%) | 164,170 (503.9%) | 0 (0.0%) | 196,902 (100.0%) |
+| OAI-SearchBot | 803,581 | 0 (0.0%) | 0 (0%) | 0 (0%) | 0 (0%) | 1 (0.0%) | 803,580 (100.0%) |
+| Applebot | 154,365 | 545 (0.4%) | 9,265 (1700.0%) | 23,426 (252.8%) | 537,809 (2295.8%) | 0 (0.0%) | 725,410 (100.0%) |
+| ClaudeBot | 102,565 | 52,960 (51.6%) | 2,810 (5.3%) | 121,184 (4312.6%) | 404,355 (333.7%) | 0 (0.0%) | 683,874 (100.0%) |
+| GPTBot | 1 | 134,667 (13466700.0%) | 393 (0.3%) | 24,861 (6326.0%) | 242,228 (974.3%) | 232,449 (57.8%) | 169,834 (42.2%) |
+| Meta-ExternalAgent | 0 | 12 (0%) | 138 (1150.0%) | 33,007 (23918.1%) | 165,943 (502.8%) | 0 (0.0%) | 199,100 (100.0%) |
 | Googlebot | 67 | 0 (0.0%) | 18 (0%) | 27 (150.0%) | 255 (944.4%) | 20 (5.4%) | 352 (94.6%) |
 | MJ12bot | 94 | 0 (0.0%) | 8 (0%) | 40 (500.0%) | 44 (110.0%) | 0 (0.0%) | 186 (100.0%) |
 | l9scan | 0 | 0 (0%) | 16 (0%) | 112 (700.0%) | 0 (0.0%) | 0 (0.0%) | 128 (100.0%) |
@@ -164,23 +164,23 @@ Requests at each step of the discovery path; the percentage is the share of the 
 
 | Group | Requests | Share | Top bots |
 | --- | ---: | ---: | --- |
-| programming-and-software | 580,518 | 22.0% | ClaudeBot 338,406, non-bot 144,592 |
-| data-and-analytics | 280,442 | 10.6% | non-bot 140,848, Applebot 48,292 |
-| cloud-security-and-it | 243,783 | 9.2% | non-bot 131,876, Applebot 55,609 |
-| school-science-and-knowledge | 240,845 | 9.1% | non-bot 140,541, Applebot 60,091 |
-| ai-and-machine-learning | 233,663 | 8.8% | non-bot 138,679, Applebot 54,211 |
-| health-fitness-and-wellness | 218,946 | 8.3% | non-bot 121,031, Applebot 58,682 |
-| life-home-and-hobbies | 215,838 | 8.2% | non-bot 126,816, Applebot 46,243 |
-| career-and-professional-skills | 214,940 | 8.1% | non-bot 122,212, Applebot 52,979 |
-| business-marketing-and-finance | 210,242 | 8.0% | non-bot 115,806, Applebot 56,335 |
-| creative-design-and-media | 203,976 | 7.7% | non-bot 120,797, Applebot 44,677 |
+| programming-and-software | 582,495 | 21.9% | ClaudeBot 339,482, non-bot 144,743 |
+| data-and-analytics | 281,801 | 10.6% | non-bot 141,004, Applebot 48,934 |
+| cloud-security-and-it | 245,052 | 9.2% | non-bot 131,990, Applebot 56,373 |
+| school-science-and-knowledge | 242,071 | 9.1% | non-bot 140,719, Applebot 60,833 |
+| ai-and-machine-learning | 234,635 | 8.8% | non-bot 138,853, Applebot 54,703 |
+| health-fitness-and-wellness | 220,058 | 8.3% | non-bot 121,126, Applebot 59,398 |
+| life-home-and-hobbies | 216,927 | 8.2% | non-bot 126,937, Applebot 46,912 |
+| career-and-professional-skills | 215,980 | 8.1% | non-bot 122,351, Applebot 53,566 |
+| business-marketing-and-finance | 211,282 | 8.0% | non-bot 115,905, Applebot 56,968 |
+| creative-design-and-media | 204,887 | 7.7% | non-bot 120,913, Applebot 45,164 |
 
 **robots.txt violations.** Requests that ignored a Disallow: crawling while banned (a banned visitor's robots.txt says Disallow: / for the ban duration), or fetching /admin/, /cart/ or /api/, which the public robots.txt disallows. The /robots.txt fetch itself never counts. Older logs have no violation data, so this grows as new logs arrive.
 
 | Bot | Violations | Share | Banned requests |
 | --- | ---: | ---: | ---: |
-| GPTBot | 1,338,000 | 49.3% | 1,625,142 |
-| Applebot | 667,004 | 24.6% | 1,074,524 |
+| GPTBot | 1,348,524 | 49.5% | 1,635,666 |
+| Applebot | 669,745 | 24.6% | 1,077,386 |
 | ClaudeBot | 103,585 | 3.8% | 132,337 |
 | non-bot | 97,797 | 3.6% | 97,408 |
 | non-bot | 35,681 | 1.3% | 35,681 |
@@ -218,7 +218,7 @@ Requests at each step of the discovery path; the percentage is the share of the 
 | non-bot | 7,248 | 0.3% | 7,248 |
 | non-bot | 7,238 | 0.3% | 7,238 |
 | non-bot | 4,878 | 0.2% | 0 |
-| Meta-ExternalAgent | 1,378 | 0.1% | 368 |
+| Meta-ExternalAgent | 1,399 | 0.1% | 368 |
 | non-bot | 417 | 0.0% | 136 |
 | non-bot | 226 | 0.0% | 78 |
 | non-bot | 96 | 0.0% | 2,392 |
@@ -226,9 +226,9 @@ Requests at each step of the discovery path; the percentage is the share of the 
 | non-bot | 53 | 0.0% | 0 |
 | non-bot | 45 | 0.0% | 0 |
 | non-bot | 37 | 0.0% | 6 |
-| non-bot | 34 | 0.0% | 0 |
+| non-bot | 35 | 0.0% | 0 |
 | non-bot | 30 | 0.0% | 0 |
-| non-bot | 26 | 0.0% | 213,643 |
+| non-bot | 26 | 0.0% | 225,327 |
 | non-bot | 24 | 0.0% | 10 |
 | non-bot | 23 | 0.0% | 0 |
 | non-bot | 15 | 0.0% | 0 |
@@ -269,16 +269,16 @@ Requests at each step of the discovery path; the percentage is the share of the 
 
 ## Hits by domain
 
-Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs have no hostname data, so this grows as new logs arrive.
+Per-host counting covers 1,938,437 of 7,918,385 served hits (24.5%). Older logs have no hostname data, so this grows as new logs arrive.
 
 **By base domain** (last two labels, so a few multi-part suffixes may group oddly)
 
 | Domain | Hostnames | Served | During bans | Top bots (served) |
 | --- | ---: | ---: | ---: | --- |
-| `nishad.top` | 112425 | 1,435,730 | 551,261 | non-bot 1,025,553, ClaudeBot 150,326, Applebot 112,203 |
-| `chickenkiller.com` | 2 | 245,978 | 85,304 | ClaudeBot 73,084, Applebot 56,521, Meta-ExternalAgent 55,835 |
-| `twilightparadox.com` | 1 | 165,818 | 61,291 | ClaudeBot 83,703, non-bot 48,256, Applebot 17,876 |
-| `mooo.com` | 1 | 80,742 | 66,447 | Applebot 51,794, non-bot 15,444, ClaudeBot 10,046 |
+| `nishad.top` | 112521 | 1,438,375 | 551,699 | non-bot 1,026,818, ClaudeBot 150,579, Applebot 113,033 |
+| `chickenkiller.com` | 2 | 249,019 | 86,302 | ClaudeBot 73,516, Applebot 58,647, Meta-ExternalAgent 55,985 |
+| `twilightparadox.com` | 1 | 167,220 | 61,291 | ClaudeBot 84,107, non-bot 48,568, Applebot 17,876 |
+| `mooo.com` | 1 | 83,077 | 66,447 | Applebot 53,912, non-bot 15,604, ClaudeBot 10,068 |
 | `crabdance.com` | 1 | 734 | 193 | Applebot 666, non-bot 68 |
 | `0.1` | 1 | 10 | 0 | non-bot 10 |
 | `my.to` | 1 | 2 | 0 | non-bot 2 |
@@ -288,17 +288,17 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Hostname | Served | During bans | Top bots (served) |
 | --- | ---: | ---: | --- |
 | `news.nishad.top` | 188,196 | 301,640 | ClaudeBot 80,554, OAI-SearchBot 77,751, non-bot 23,374 |
-| `cleo.chickenkiller.com` | 245,884 | 85,223 | ClaudeBot 73,084, Applebot 56,470, Meta-ExternalAgent 55,835 |
-| `recorded.twilightparadox.com` | 165,818 | 61,291 | ClaudeBot 83,703, non-bot 48,256, Applebot 17,876 |
-| `kamka.mooo.com` | 80,742 | 66,447 | Applebot 51,794, non-bot 15,444, ClaudeBot 10,046 |
+| `cleo.chickenkiller.com` | 248,910 | 86,221 | ClaudeBot 73,516, Applebot 58,581, Meta-ExternalAgent 55,985 |
+| `recorded.twilightparadox.com` | 167,220 | 61,291 | ClaudeBot 84,107, non-bot 48,568, Applebot 17,876 |
+| `kamka.mooo.com` | 83,077 | 66,447 | Applebot 53,912, non-bot 15,604, ClaudeBot 10,068 |
 | `account.nishad.top` | 109,583 | 617 | non-bot 109,422, ClaudeBot 124, Meta-ExternalAgent 28 |
-| `www.nishad.top` | 68,197 | 39,860 | Applebot 67,709, non-bot 488 |
+| `www.nishad.top` | 68,688 | 39,860 | Applebot 68,198, non-bot 490 |
 | `account-online.nishad.top` | 50,626 | 224 | non-bot 50,625, GPTBot 1 |
 | `account-hub.nishad.top` | 40,781 | 68 | non-bot 40,777, MJ12bot 2, GPTBot 2 |
-| `blog-hub.nishad.top` | 14,440 | 20,349 | Applebot 14,409, GPTBot 22, non-bot 9 |
+| `blog-hub.nishad.top` | 14,447 | 20,349 | Applebot 14,416, GPTBot 22, non-bot 9 |
 | `account-central.nishad.top` | 34,509 | 87 | non-bot 34,487, GPTBot 15, ClaudeBot 5 |
+| `database-zone.nishad.top` | 21,064 | 10,976 | ClaudeBot 20,084, Meta-ExternalAgent 934, non-bot 45 |
 | `account-lab.nishad.top` | 31,858 | 179 | non-bot 31,787, Meta-ExternalAgent 47, GPTBot 24 |
-| `database-zone.nishad.top` | 21,012 | 10,976 | ClaudeBot 20,032, Meta-ExternalAgent 934, non-bot 45 |
 | `account-zone.nishad.top` | 31,654 | 1 | non-bot 31,626, ClaudeBot 27, Meta-ExternalAgent 1 |
 | `account-works.nishad.top` | 30,213 | 117 | non-bot 30,209, GPTBot 4 |
 | `account-direct.nishad.top` | 30,103 | 0 | non-bot 30,065, Meta-ExternalAgent 33, OAI-SearchBot 4 |
@@ -308,72 +308,72 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 ### OAI-SearchBot
 
 - **Owner:** Microsoft Corporation (AS8075)
-- **Hits:** 799,203 (10.1%) from 297 IP(s) in 2 /16 range(s)
+- **Hits:** 803,581 (10.1%) from 297 IP(s) in 2 /16 range(s)
 - **/24 ranges (IPs):** `74.7.230.0/24` (57), `74.7.241.0/24` (57), `74.7.244.0/24` (56), `74.7.175.0/24` (55), `74.7.228.0/24` (55), `51.8.102.0/24` (17)
 - **Vendor range check:** all 297 IPs are inside the vendor's published ranges
 - **Link-follow vs direct:** 0.0% followed maze links, 100.0% direct fetches
-- **robots.txt requests:** 799,203 (100.0%); sitemap.xml: 0
-- **Requests per IP:** 2,690.9 average
-- **Bans:** 2,080; 620,283 further requests logged while banned
-- **Top sections:** robots.txt 799,203
+- **robots.txt requests:** 803,581 (100.0%); sitemap.xml: 0
+- **Requests per IP:** 2,705.7 average
+- **Bans:** 2,084; 624,164 further requests logged while banned
+- **Top sections:** robots.txt 803,581
 - **User agent:** `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; c`
 
 ### Applebot
 
 - **Owner:** Apple Inc. (AS714)
-- **Hits:** 718,601 (9.1%) from 4,206 IP(s) in 1 /16 range(s)
+- **Hits:** 725,410 (9.2%) from 4,206 IP(s) in 1 /16 range(s)
 - **/24 ranges (IPs):** `17.166.155.0/24` (251), `17.166.23.0/24` (251), `17.166.152.0/24` (250), `17.166.232.0/24` (250), `17.166.236.0/24` (250), `17.166.25.0/24` (250), `17.166.150.0/24` (248), `17.166.235.0/24` (248), +10 more
 - **Link-follow vs direct:** 0.0% followed maze links, 100.0% direct fetches
-- **robots.txt requests:** 154,084 (21.4%); sitemap.xml: 536
-- **Requests per IP:** 170.9 average
-- **Bans:** 1,257; 1,074,524 further requests logged while banned
-- **robots.txt violations:** 667,004 requests that ignored a Disallow (crawling while banned under Disallow: /, or fetching /admin/, /cart/ or /api/)
-- **Top sections:** learn 531,605, robots.txt 154,084, knowledge-base 942, blog 903, help-centre 862, newsroom 837
-- **Top topics:** cryptocurrency-and-blockchain 7,470, physics-chemistry-biology 7,407, science-explained 7,253, sleep-improvement 7,146, meditation-and-mindfulness 6,787, stress-and-burnout 6,710
+- **robots.txt requests:** 154,365 (21.3%); sitemap.xml: 545
+- **Requests per IP:** 172.5 average
+- **Bans:** 1,263; 1,077,386 further requests logged while banned
+- **robots.txt violations:** 669,745 requests that ignored a Disallow (crawling while banned under Disallow: /, or fetching /admin/, /cart/ or /api/)
+- **Top sections:** learn 537,809, robots.txt 154,365, knowledge-base 958, blog 912, help-centre 873, newsroom 844
+- **Top topics:** cryptocurrency-and-blockchain 7,500, physics-chemistry-biology 7,455, science-explained 7,363, sleep-improvement 7,298, meditation-and-mindfulness 6,858, learning-how-to-learn 6,805
 - **User agent:** `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15 (A`
 
 ### ClaudeBot
 
 - **Owner:** Amazon.com, Inc. (AS16509), Google LLC (AS396982)
-- **Hits:** 681,710 (8.6%) from 108 IP(s) in 7 /16 range(s)
+- **Hits:** 683,874 (8.6%) from 108 IP(s) in 7 /16 range(s)
 - **/24 ranges (IPs):** `216.73.216.0/24` (52), `216.73.217.0/24` (36), `216.73.219.0/24` (9), `136.79.143.0/24` (1), `136.83.20.0/24` (1), `34.152.124.0/24` (1), `34.153.21.0/24` (1), `34.162.111.0/24` (1), +6 more
 - **Vendor range check:** all 108 IPs are inside the vendor's published ranges
 - **Link-follow vs direct:** 0.0% followed maze links, 100.0% direct fetches
-- **robots.txt requests:** 102,124 (15.0%); sitemap.xml: 52,903
-- **Requests per IP:** 6,312.1 average
+- **robots.txt requests:** 102,565 (15.0%); sitemap.xml: 52,960
+- **Requests per IP:** 6,332.2 average
 - **Bans:** 410; 132,337 further requests logged while banned
 - **robots.txt violations:** 103,585 requests that ignored a Disallow (crawling while banned under Disallow: /, or fetching /admin/, /cart/ or /api/)
-- **Top sections:** learn 402,929, robots.txt 102,124, sitemap.xml 52,903, tutorials 16,069, developers 13,340, docs 10,770
-- **Top topics:** python-programming 101,036, javascript 57,732, debugging-code 57,578, no-code-low-code 25,477, programming-languages 20,820, sql-and-databases 17,913
+- **Top sections:** learn 404,355, robots.txt 102,565, sitemap.xml 52,960, tutorials 16,090, developers 13,359, docs 10,787
+- **Top topics:** python-programming 101,196, javascript 57,899, debugging-code 57,737, no-code-low-code 25,581, programming-languages 20,908, sql-and-databases 18,009
 - **User agent:** `Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)`
 
 ### GPTBot
 
 - **Owner:** Cloudflare, Inc. (AS13335), Fastly, Inc. (AS394192), Microsoft Corporation (AS8075)
-- **Hits:** 400,591 (5.1%) from 708 IP(s) in 5 /16 range(s)
-- **/24 ranges (IPs):** `132.196.86.0/24` (216), `74.7.227.0/24` (114), `172.182.202.0/24` (112), `172.182.207.0/24` (106), `74.7.241.0/24` (53), `74.7.242.0/24` (52), `74.7.243.0/24` (51), `87.81.224.0/24` (2), +2 more
-- **Vendor range check:** 704/708 IPs inside published ranges; **not listed:** `104.29.196.211`, `87.81.224.107`, `87.81.224.64`, `87.81.235.108`
-- **Link-follow vs direct:** 57.7% followed maze links, 42.3% direct fetches
-- **robots.txt requests:** 1 (0.0%); sitemap.xml: 134,429
-- **Requests per IP:** 565.8 average
-- **Bans:** 1,317; 1,625,142 further requests logged while banned
-- **robots.txt violations:** 1,338,000 requests that ignored a Disallow (crawling while banned under Disallow: /, or fetching /admin/, /cart/ or /api/)
-- **Top sections:** learn 240,979, sitemap.xml 134,429, about 1,238, blog 1,163, testimonials 710, services 706
-- **Top topics:** data-privacy 9,827, mobile-app-development 5,459, baking-and-cuisines 3,195, relationships-and-communication 3,170, cooking-and-recipes 3,130, public-speaking 2,916
+- **Hits:** 402,283 (5.1%) from 709 IP(s) in 5 /16 range(s)
+- **/24 ranges (IPs):** `132.196.86.0/24` (218), `172.182.202.0/24` (114), `74.7.227.0/24` (114), `172.182.207.0/24` (103), `74.7.241.0/24` (53), `74.7.242.0/24` (52), `74.7.243.0/24` (51), `87.81.224.0/24` (2), +2 more
+- **Vendor range check:** 705/709 IPs inside published ranges; **not listed:** `104.29.196.211`, `87.81.224.107`, `87.81.224.64`, `87.81.235.108`
+- **Link-follow vs direct:** 57.8% followed maze links, 42.2% direct fetches
+- **robots.txt requests:** 1 (0.0%); sitemap.xml: 134,667
+- **Requests per IP:** 567.4 average
+- **Bans:** 1,327; 1,635,666 further requests logged while banned
+- **robots.txt violations:** 1,348,524 requests that ignored a Disallow (crawling while banned under Disallow: /, or fetching /admin/, /cart/ or /api/)
+- **Top sections:** learn 242,228, sitemap.xml 134,667, about 1,250, blog 1,165, testimonials 712, services 710
+- **Top topics:** data-privacy 9,837, mobile-app-development 5,466, baking-and-cuisines 3,206, relationships-and-communication 3,187, cooking-and-recipes 3,140, public-speaking 2,929
 - **User agent:** `Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)`
 
 ### Meta-ExternalAgent
 
 - **Owner:** Facebook, Inc. (AS32934)
-- **Hits:** 196,902 (2.5%) from 75 IP(s) in 1 /16 range(s)
+- **Hits:** 199,100 (2.5%) from 75 IP(s) in 1 /16 range(s)
 - **/24 ranges (IPs):** `57.141.0.0/24` (75)
 - **Link-follow vs direct:** 0.0% followed maze links, 100.0% direct fetches
 - **robots.txt requests:** 0 (0.0%); sitemap.xml: 12
-- **Requests per IP:** 2,625.4 average
+- **Requests per IP:** 2,654.7 average
 - **Bans:** 7; 368 further requests logged while banned
-- **robots.txt violations:** 1,378 requests that ignored a Disallow (crawling while banned under Disallow: /, or fetching /admin/, /cart/ or /api/)
-- **Top sections:** learn 164,170, about 1,364, api 1,010, support 1,001, blog 987, guides 975
-- **Top topics:** python-programming 1,824, literature 1,803, science-explained 1,787, physics-chemistry-biology 1,787, prompt-engineering 1,774, ai-coding-tools 1,766
+- **robots.txt violations:** 1,399 requests that ignored a Disallow (crawling while banned under Disallow: /, or fetching /admin/, /cart/ or /api/)
+- **Top sections:** learn 165,943, about 1,383, api 1,031, support 1,013, blog 1,004, guides 988
+- **Top topics:** python-programming 1,843, literature 1,826, science-explained 1,802, physics-chemistry-biology 1,799, ai-coding-tools 1,788, prompt-engineering 1,786
 - **User agent:** `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 (compati`
 
 ### Googlebot
@@ -390,7 +390,7 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 
 ### MJ12bot
 
-- **Owner:** Cloudflare, Inc. (AS13335), Comcast Cable Communications, LLC (AS7015), Hetzner Online GmbH (AS24940), KPN B.V. (AS1136), Lyse Tele (AS29695), MY-TEC S.A. (AS264658), OVH SAS (AS16276), Telenor Norge AS (AS2119), VSE NET GmbH (AS9063), netcup GmbH (AS197540), wilhelm.tel GmbH (AS15943)
+- **Owner:** Cloudflare, Inc. (AS13335), Delta-Net LLC (AS48279), Hetzner Online GmbH (AS24940), KPN B.V. (AS1136), Lyse Tele (AS29695), MY-TEC S.A. (AS264658), OVH SAS (AS16276), Telenor Norge AS (AS2119), VSE NET GmbH (AS9063), netcup GmbH (AS197540), wilhelm.tel GmbH (AS15943)
 - **Hits:** 186 (0.0%) from 57 IP(s) in 24 /16 range(s)
 - **/24 ranges (IPs):** `147.135.213.0/24` (4), `51.68.234.0/24` (3), `54.37.252.0/24` (3), `145.239.65.0/24` (2), `145.239.66.0/24` (2), `145.239.69.0/24` (2), `51.83.9.0/24` (2), `54.37.86.0/24` (2), +36 more
 - **Link-follow vs direct:** 0.0% followed maze links, 100.0% direct fetches
@@ -449,82 +449,82 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 
 | Owner | Hits | Share | /16s | IPs | Top ranges |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Amazon.com, Inc. (AS16509) | 2,226,292 | 28.2% | 217 | 4062 | `216.73.0.0/16`, `44.243.0.0/16`, `184.36.0.0/16`, `44.244.0.0/16` |
-| Microsoft Corporation (AS8075) | 1,201,467 | 15.2% | 38 | 1060 | `74.7.0.0/16`, `172.182.0.0/16`, `132.196.0.0/16`, `20.219.0.0/16` |
-| Facebook, Inc. (AS32934) | 962,345 | 12.2% | 5 | 645 | `173.252.0.0/16`, `57.141.0.0/16`, `69.63.0.0/16`, `69.171.0.0/16` |
-| Apple Inc. (AS714) | 718,602 | 9.1% | 2 | 4207 | `17.166.0.0/16`, `17.183.0.0/16` |
-| Web2Objects LLC (AS62874) | 529,893 | 6.7% | 8 | 1630 | `104.194.0.0/16`, `104.37.0.0/16`, `104.200.0.0/16`, `104.143.0.0/16` |
-| Google LLC (AS396982) | 370,943 | 4.7% | 185 | 949 | `16.216.0.0/16`, `34.91.0.0/16`, `35.204.0.0/16`, `34.90.0.0/16` |
-| GTT Communications Inc. (AS3257) | 318,109 | 4.0% | 7 | 2781 | `172.121.0.0/16`, `104.165.0.0/16`, `70.39.0.0/16`, `45.86.0.0/16` |
-| VIVID-HOSTING LLC (AS64200) | 296,530 | 3.8% | 2 | 766 | `104.232.0.0/16`, `103.105.0.0/16` |
+| Amazon.com, Inc. (AS16509) | 2,228,802 | 28.1% | 218 | 4068 | `216.73.0.0/16`, `44.243.0.0/16`, `184.36.0.0/16`, `44.244.0.0/16` |
+| Microsoft Corporation (AS8075) | 1,207,538 | 15.2% | 38 | 1060 | `74.7.0.0/16`, `172.182.0.0/16`, `132.196.0.0/16`, `20.219.0.0/16` |
+| Facebook, Inc. (AS32934) | 976,373 | 12.3% | 5 | 641 | `173.252.0.0/16`, `57.141.0.0/16`, `69.63.0.0/16`, `69.171.0.0/16` |
+| Apple Inc. (AS714) | 725,411 | 9.2% | 2 | 4207 | `17.166.0.0/16`, `17.183.0.0/16` |
+| Web2Objects LLC (AS62874) | 721,182 | 9.1% | 9 | 2146 | `104.194.0.0/16`, `104.232.0.0/16`, `104.37.0.0/16`, `104.200.0.0/16` |
+| Google LLC (AS396982) | 372,459 | 4.7% | 185 | 972 | `16.216.0.0/16`, `34.91.0.0/16`, `35.204.0.0/16`, `34.90.0.0/16` |
+| GTT Communications Inc. (AS3257) | 318,113 | 4.0% | 7 | 2780 | `172.121.0.0/16`, `104.165.0.0/16`, `70.39.0.0/16`, `45.86.0.0/16` |
 | HostPapa (AS36352) | 260,381 | 3.3% | 16 | 796 | `104.168.0.0/16`, `107.172.0.0/16`, `23.94.0.0/16`, `107.173.0.0/16` |
 | EGIHosting (AS18779) | 221,044 | 2.8% | 7 | 617 | `50.118.0.0/16`, `192.177.0.0/16`, `142.111.0.0/16`, `166.88.0.0/16` |
-| WhiteLabelColo (AS394474) | 207,329 | 2.6% | 3 | 771 | `45.5.0.0/16`, `191.102.0.0/16`, `170.254.0.0/16` |
+| WhiteLabelColo (AS394474) | 207,341 | 2.6% | 3 | 772 | `45.5.0.0/16`, `191.102.0.0/16`, `170.254.0.0/16` |
 | Colocation America Corporation (AS47007) | 110,162 | 1.4% | 2 | 261 | `104.224.0.0/16`, `173.46.0.0/16` |
 | Wave Broadband (AS11404) | 109,728 | 1.4% | 1 | 263 | `104.164.0.0/16` |
+| VIVID-HOSTING LLC (AS64200) | 105,241 | 1.3% | 1 | 250 | `103.105.0.0/16` |
 | DedFiberCo (AS16628) | 87,016 | 1.1% | 1 | 202 | `104.237.0.0/16` |
 | ColoUp (AS19084) | 86,835 | 1.1% | 2 | 205 | `104.222.0.0/16`, `162.245.0.0/16` |
 | Scaleway SAS (AS12876) | 52,055 | 0.7% | 6 | 327 | `51.158.0.0/16`, `151.115.0.0/16`, `51.159.0.0/16`, `62.210.0.0/16` |
 | Cogent Communications, LLC (AS174) | 43,575 | 0.6% | 8 | 143 | `38.128.0.0/16`, `154.12.0.0/16`, `154.21.0.0/16`, `154.9.0.0/16` |
-| Hetzner Online GmbH (AS24940) | 13,761 | 0.2% | 28 | 53 | `65.109.0.0/16`, `65.21.0.0/16`, `91.98.0.0/16`, `138.199.0.0/16` |
+| Hetzner Online GmbH (AS24940) | 13,764 | 0.2% | 29 | 55 | `65.109.0.0/16`, `65.21.0.0/16`, `91.98.0.0/16`, `138.199.0.0/16` |
 | OTEnet S.A. (AS6799) | 12,943 | 0.2% | 17 | 33 | `2.86.0.0/16`, `5.144.0.0/16`, `79.131.0.0/16`, `94.64.0.0/16` |
 | DA International Group Ltd. (AS203380) | 11,120 | 0.1% | 2 | 3 | `217.217.0.0/16`, `83.171.0.0/16` |
-| Tencent Building, Kejizhongyi Avenue (AS132203) | 6,671 | 0.1% | 36 | 392 | `43.157.0.0/16`, `43.166.0.0/16`, `43.153.0.0/16`, `43.130.0.0/16` |
-| Amazon.com, Inc. (AS14618) | 6,263 | 0.1% | 266 | 1646 | `54.198.0.0/16`, `184.198.0.0/16`, `3.89.0.0/16`, `3.81.0.0/16` |
-| UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED (AS135377) | 6,038 | 0.1% | 5 | 12 | `152.32.0.0/16`, `154.51.0.0/16`, `123.58.0.0/16`, `103.218.0.0/16` |
-| Techoff Srv Limited (AS48090) | 2,604 | 0.0% | 3 | 30 | `195.178.0.0/16`, `45.148.0.0/16`, `93.123.0.0/16` |
-| Tc Datacenter Limited (AS218785) | 2,382 | 0.0% | 2 | 21 | `45.138.0.0/16`, `185.218.0.0/16` |
+| Tencent Building, Kejizhongyi Avenue (AS132203) | 6,679 | 0.1% | 36 | 390 | `43.157.0.0/16`, `43.166.0.0/16`, `43.153.0.0/16`, `43.130.0.0/16` |
+| Amazon.com, Inc. (AS14618) | 6,442 | 0.1% | 266 | 1663 | `54.198.0.0/16`, `184.198.0.0/16`, `3.89.0.0/16`, `3.81.0.0/16` |
+| UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED (AS135377) | 6,075 | 0.1% | 6 | 14 | `152.32.0.0/16`, `154.51.0.0/16`, `123.58.0.0/16`, `103.218.0.0/16` |
+| Techoff Srv Limited (AS48090) | 2,626 | 0.0% | 3 | 30 | `195.178.0.0/16`, `45.148.0.0/16`, `93.123.0.0/16` |
+| Tc Datacenter Limited (AS218785) | 2,400 | 0.0% | 2 | 21 | `45.138.0.0/16`, `185.218.0.0/16` |
 | AGOTOZ PTE. LTD. (AS9465) | 1,857 | 0.0% | 1 | 7 | `156.225.0.0/16` |
-| DigitalOcean, LLC (AS14061) | 1,506 | 0.0% | 62 | 374 | `146.190.0.0/16`, `68.183.0.0/16`, `178.128.0.0/16`, `137.184.0.0/16` |
+| DigitalOcean, LLC (AS14061) | 1,508 | 0.0% | 62 | 375 | `146.190.0.0/16`, `68.183.0.0/16`, `178.128.0.0/16`, `137.184.0.0/16` |
 | M247 Europe SRL (AS9009) | 1,008 | 0.0% | 18 | 177 | `146.70.0.0/16`, `104.253.0.0/16`, `103.4.0.0/16`, `104.239.0.0/16` |
 | CustodianDC Limited (AS50300) | 884 | 0.0% | 1 | 3 | `5.102.0.0/16` |
-| Alibaba (US) Technology Co., Ltd. (AS45102) | 826 | 0.0% | 14 | 86 | `43.106.0.0/16`, `8.218.0.0/16`, `47.84.0.0/16`, `43.98.0.0/16` |
+| Alibaba (US) Technology Co., Ltd. (AS45102) | 834 | 0.0% | 14 | 85 | `43.106.0.0/16`, `8.218.0.0/16`, `47.84.0.0/16`, `47.79.0.0/16` |
 | OVH SAS (AS16276) | 749 | 0.0% | 40 | 86 | `158.69.0.0/16`, `149.56.0.0/16`, `51.83.0.0/16`, `144.217.0.0/16` |
-| Datacamp Limited (AS212238) | 709 | 0.0% | 29 | 149 | `84.233.0.0/16`, `64.137.0.0/16`, `205.188.0.0/16`, `37.19.0.0/16` |
+| Datacamp Limited (AS212238) | 703 | 0.0% | 28 | 143 | `84.233.0.0/16`, `64.137.0.0/16`, `205.188.0.0/16`, `37.19.0.0/16` |
 | Cloudflare, Inc. (AS13335) | 649 | 0.0% | 2 | 37 | `104.29.0.0/16`, `104.28.0.0/16` |
 | T-Mobile USA, Inc. (AS21928) | 532 | 0.0% | 4 | 41 | `47.17.0.0/16`, `172.56.0.0/16`, `172.59.0.0/16`, `172.58.0.0/16` |
 | GitHub, Inc. (AS36459) | 514 | 0.0% | 1 | 37 | `140.82.0.0/16` |
 | Team Blue Carrier Limited (AS34282) | 507 | 0.0% | 1 | 2 | `85.92.0.0/16` |
 | CHINANET Guangdong province network (AS58466) | 435 | 0.0% | 1 | 5 | `106.75.0.0/16` |
 | NTT America, Inc. (AS2914) | 432 | 0.0% | 1 | 10 | `216.167.0.0/16` |
-| HostRoyale Technologies Pvt Ltd (AS203020) | 391 | 0.0% | 21 | 136 | `45.92.0.0/16`, `209.207.0.0/16`, `161.123.0.0/16`, `31.209.0.0/16` |
-| Hype Enterprises (AS13332) | 386 | 0.0% | 8 | 63 | `45.249.0.0/16`, `206.206.0.0/16`, `67.227.0.0/16`, `173.211.0.0/16` |
+| HostRoyale Technologies Pvt Ltd (AS203020) | 388 | 0.0% | 20 | 134 | `45.92.0.0/16`, `209.207.0.0/16`, `161.123.0.0/16`, `31.209.0.0/16` |
 | BestDC Limited (AS216014) | 378 | 0.0% | 1 | 4 | `193.47.0.0/16` |
+| Hype Enterprises (AS13332) | 364 | 0.0% | 6 | 45 | `45.249.0.0/16`, `206.206.0.0/16`, `67.227.0.0/16`, `45.115.0.0/16` |
 | Cablevision Systems Corp. (AS6128) | 350 | 0.0% | 22 | 29 | `69.115.0.0/16`, `24.189.0.0/16`, `24.228.0.0/16`, `67.82.0.0/16` |
 | Google LLC (AS15169) | 344 | 0.0% | 3 | 13 | `66.249.0.0/16`, `74.125.0.0/16`, `192.178.0.0/16` |
-| Comcast Cable Communications, LLC (AS7922) | 341 | 0.0% | 159 | 250 | `48.46.0.0/16`, `48.45.0.0/16`, `48.44.0.0/16`, `73.12.0.0/16` |
+| Comcast Cable Communications, LLC (AS7922) | 343 | 0.0% | 161 | 252 | `48.46.0.0/16`, `48.45.0.0/16`, `48.44.0.0/16`, `73.12.0.0/16` |
 | Blatant (AS403005) | 294 | 0.0% | 2 | 3 | `196.251.0.0/16`, `64.89.0.0/16` |
-| HostRoyale Technologies Pvt Ltd (AS207990) | 285 | 0.0% | 17 | 73 | `194.34.0.0/16`, `217.9.0.0/16`, `83.229.0.0/16`, `217.194.0.0/16` |
+| HostRoyale Technologies Pvt Ltd (AS207990) | 289 | 0.0% | 18 | 76 | `194.34.0.0/16`, `217.9.0.0/16`, `83.229.0.0/16`, `217.194.0.0/16` |
 | B2 Net Solutions Inc. (AS55286) | 268 | 0.0% | 11 | 153 | `38.154.0.0/16`, `152.232.0.0/16`, `23.236.0.0/16`, `192.241.0.0/16` |
 | Censys, Inc. (AS398324) | 259 | 0.0% | 1 | 44 | `66.132.0.0/16` |
 | Fastly, Inc. (AS394192) | 244 | 0.0% | 1 | 199 | `87.81.0.0/16` |
 | VPS Dedicated LLC (AS197769) | 213 | 0.0% | 1 | 2 | `102.220.0.0/16` |
 | UAB Host Baltic (AS209605) | 209 | 0.0% | 1 | 1 | `141.98.0.0/16` |
 | WholeSale Internet, Inc. (AS32097) | 188 | 0.0% | 1 | 1 | `23.128.0.0/16` |
-| TechTies Inc. (AS197170) | 183 | 0.0% | 6 | 19 | `91.92.0.0/16`, `85.11.0.0/16`, `45.156.0.0/16`, `93.152.0.0/16` |
 | Fast Servers (Pty) Ltd (AS35830) | 178 | 0.0% | 6 | 59 | `77.81.0.0/16`, `130.49.0.0/16`, `45.66.0.0/16`, `45.88.0.0/16` |
-| Latitude.sh LTDA (AS262287) | 174 | 0.0% | 5 | 89 | `92.112.0.0/16`, `104.252.0.0/16`, `45.38.0.0/16`, `91.123.0.0/16` |
 | Eweka Internet Services B.V. (AS34343) | 173 | 0.0% | 2 | 5 | `81.171.0.0/16`, `91.148.0.0/16` |
+| 1337 Services GmbH (AS210558) | 166 | 0.0% | 2 | 3 | `45.94.0.0/16`, `185.19.0.0/16` |
+| TechTies Inc. (AS197170) | 166 | 0.0% | 5 | 17 | `91.92.0.0/16`, `85.11.0.0/16`, `45.156.0.0/16`, `94.26.0.0/16` |
 | WebWorld (AS30900) | 161 | 0.0% | 3 | 55 | `82.23.0.0/16`, `82.29.0.0/16`, `82.25.0.0/16` |
 | Cox Communications Inc. (AS22773) | 155 | 0.0% | 38 | 70 | `90.96.0.0/16`, `91.124.0.0/16`, `64.84.0.0/16`, `89.185.0.0/16` |
 | Alex Largman (AS59651) | 149 | 0.0% | 6 | 77 | `170.168.0.0/16`, `122.8.0.0/16`, `193.202.0.0/16`, `5.181.0.0/16` |
-| 1337 Services GmbH (AS210558) | 146 | 0.0% | 1 | 1 | `45.94.0.0/16` |
 | Charter Communications LLC (AS20115) | 144 | 0.0% | 24 | 61 | `198.138.0.0/16`, `74.112.0.0/16`, `45.58.0.0/16`, `199.58.0.0/16` |
 | Oracle Corporation (AS31898) | 140 | 0.0% | 17 | 18 | `129.213.0.0/16`, `141.148.0.0/16`, `145.241.0.0/16`, `193.122.0.0/16` |
+| Latitude.sh LTDA (AS262287) | 139 | 0.0% | 4 | 71 | `92.112.0.0/16`, `104.252.0.0/16`, `91.123.0.0/16`, `85.198.0.0/16` |
 | LogicWeb Inc. (AS64286) | 136 | 0.0% | 6 | 52 | `154.6.0.0/16`, `149.57.0.0/16`, `64.64.0.0/16`, `98.159.0.0/16` |
 | Akamai Connected Cloud (AS63949) | 126 | 0.0% | 18 | 51 | `172.236.0.0/16`, `45.79.0.0/16`, `66.228.0.0/16`, `172.104.0.0/16` |
 | SYN LTD (AS64080) | 122 | 0.0% | 6 | 68 | `45.43.0.0/16`, `107.181.0.0/16`, `155.254.0.0/16`, `198.105.0.0/16` |
+| ISP4Life INC (AS394814) | 117 | 0.0% | 1 | 19 | `95.164.0.0/16` |
 | Datacamp Limited (AS60068) | 114 | 0.0% | 2 | 3 | `89.187.0.0/16`, `185.152.0.0/16` |
-| ISP4Life INC (AS394814) | 104 | 0.0% | 1 | 12 | `95.164.0.0/16` |
 | Driftnet Ltd (AS211298) | 101 | 0.0% | 3 | 50 | `195.96.0.0/16`, `87.236.0.0/16`, `185.247.0.0/16` |
 | HostRoyale Technologies Pvt Ltd (AS133499) | 98 | 0.0% | 3 | 14 | `89.184.0.0/16`, `77.95.0.0/16`, `80.240.0.0/16` |
+| Leaseweb USA, Inc. (AS395954) | 91 | 0.0% | 7 | 59 | `136.0.0.0/16`, `89.249.0.0/16`, `212.42.0.0/16`, `152.163.0.0/16` |
 | Tier.Net Technologies LLC (AS397423) | 90 | 0.0% | 6 | 50 | `31.58.0.0/16`, `198.37.0.0/16`, `173.0.0.0/16`, `147.124.0.0/16` |
 | Global Transit Systems LLC (AS213954) | 89 | 0.0% | 3 | 56 | `157.22.0.0/16`, `185.168.0.0/16`, `185.201.0.0/16` |
 | Charter Communications Inc (AS11426) | 88 | 0.0% | 20 | 46 | `108.59.0.0/16`, `175.29.0.0/16`, `62.72.0.0/16`, `206.232.0.0/16` |
-| AT&T Enterprises, LLC (AS7018) | 86 | 0.0% | 76 | 84 | `104.56.0.0/16`, `107.202.0.0/16`, `107.206.0.0/16`, `172.6.0.0/16` |
-| Leaseweb USA, Inc. (AS395954) | 83 | 0.0% | 6 | 55 | `136.0.0.0/16`, `89.249.0.0/16`, `212.42.0.0/16`, `208.70.0.0/16` |
+| AT&T Enterprises, LLC (AS7018) | 87 | 0.0% | 77 | 85 | `104.56.0.0/16`, `107.202.0.0/16`, `107.206.0.0/16`, `172.6.0.0/16` |
+| Kaspersky Lab Switzerland GmbH (AS200107) | 81 | 0.0% | 2 | 9 | `93.159.0.0/16`, `77.74.0.0/16` |
 | CHINA UNICOM China169 Backbone (AS4837) | 80 | 0.0% | 9 | 17 | `113.224.0.0/16`, `113.232.0.0/16`, `113.233.0.0/16`, `153.0.0.0/16` |
-| Kaspersky Lab Switzerland GmbH (AS200107) | 80 | 0.0% | 2 | 8 | `93.159.0.0/16`, `77.74.0.0/16` |
 | Cablevision Lightpath LLC (AS54004) | 74 | 0.0% | 2 | 14 | `74.48.0.0/16`, `107.166.0.0/16` |
 | FDCservers.net (AS30058) | 74 | 0.0% | 2 | 29 | `213.169.0.0/16`, `217.117.0.0/16` |
 | Comcast Cable Communications, LLC (AS33659) | 71 | 0.0% | 2 | 22 | `138.226.0.0/16`, `170.100.0.0/16` |
@@ -532,27 +532,27 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | LINZ STROM GAS WAERME GmbH fuer Energiedienstleistungen und Telekommunikation (AS35369) | 70 | 0.0% | 1 | 3 | `185.242.0.0/16` |
 | Verizon Business (AS701) | 69 | 0.0% | 55 | 62 | `72.69.0.0/16`, `100.17.0.0/16`, `100.7.0.0/16`, `100.8.0.0/16` |
 | Korea Telecom (AS4766) | 69 | 0.0% | 5 | 6 | `220.75.0.0/16`, `59.14.0.0/16`, `222.117.0.0/16`, `211.230.0.0/16` |
+| Colocation America Corporation (AS21769) | 66 | 0.0% | 6 | 48 | `184.174.0.0/16`, `173.211.0.0/16`, `45.127.0.0/16`, `216.74.0.0/16` |
+| Oy Crea Nova Hosting Solution Ltd (AS51765) | 65 | 0.0% | 4 | 34 | `82.22.0.0/16`, `103.101.0.0/16`, `45.149.0.0/16`, `103.99.0.0/16` |
 | Shock Hosting LLC (AS395092) | 65 | 0.0% | 2 | 36 | `82.26.0.0/16`, `82.24.0.0/16` |
 | Hangzhou Alibaba Advertising Co.,Ltd. (AS37963) | 64 | 0.0% | 10 | 13 | `8.163.0.0/16`, `8.148.0.0/16`, `121.196.0.0/16`, `47.114.0.0/16` |
 | Fast Servers (Pty) Ltd (AS43444) | 63 | 0.0% | 4 | 39 | `155.212.0.0/16`, `194.99.0.0/16`, `45.135.0.0/16`, `91.245.0.0/16` |
-| Oy Crea Nova Hosting Solution Ltd (AS51765) | 61 | 0.0% | 3 | 32 | `82.22.0.0/16`, `103.101.0.0/16`, `103.99.0.0/16` |
+| GLOBALHOSTINGSOLUTIONS INC (AS46918) | 62 | 0.0% | 2 | 21 | `91.242.0.0/16`, `45.146.0.0/16` |
 | Xneelo (Pty) Ltd (AS37153) | 61 | 0.0% | 2 | 34 | `82.21.0.0/16`, `82.27.0.0/16` |
 | Limestone Networks, Inc. (AS46475) | 58 | 0.0% | 9 | 31 | `178.20.0.0/16`, `193.151.0.0/16`, `77.243.0.0/16`, `88.218.0.0/16` |
-| GLOBALHOSTINGSOLUTIONS INC (AS46918) | 55 | 0.0% | 2 | 16 | `91.242.0.0/16`, `45.146.0.0/16` |
 | Ace Data Centers, Inc. (AS11798) | 53 | 0.0% | 3 | 39 | `50.114.0.0/16`, `23.26.0.0/16`, `185.216.0.0/16` |
 | Dedik Services Limited (AS209413) | 51 | 0.0% | 1 | 1 | `176.65.0.0/16` |
 | Getechbrothers, MB (AS202044) | 50 | 0.0% | 2 | 29 | `216.173.0.0/16`, `104.233.0.0/16` |
+| Unidentified | 50 | 0.0% | 10 | 10 | `172.18.0.0/16`, `127.0.0.0/16`, `141.97.0.0/16`, `151.218.0.0/16` |
 | Latitude.sh (AS396356) | 50 | 0.0% | 3 | 33 | `81.168.0.0/16`, `185.48.0.0/16`, `43.229.0.0/16` |
 | Virtual Systems LLC (AS6698) | 50 | 0.0% | 1 | 1 | `91.218.0.0/16` |
-| Unidentified | 49 | 0.0% | 9 | 9 | `172.18.0.0/16`, `127.0.0.0/16`, `141.97.0.0/16`, `19.8.0.0/16` |
 | The Constant Company, LLC (AS20473) | 49 | 0.0% | 9 | 10 | `137.220.0.0/16`, `45.32.0.0/16`, `192.248.0.0/16`, `45.63.0.0/16` |
+| Corporacion Laceibanetsociety (AS263740) | 49 | 0.0% | 3 | 18 | `143.137.0.0/16`, `170.246.0.0/16`, `186.65.0.0/16` |
 | HZ Hosting Ltd (AS202015) | 48 | 0.0% | 2 | 26 | `45.39.0.0/16`, `103.228.0.0/16` |
-| Corporacion Laceibanetsociety (AS263740) | 46 | 0.0% | 3 | 20 | `143.137.0.0/16`, `170.246.0.0/16`, `186.65.0.0/16` |
 | Leaseweb UK Limited (AS205544) | 46 | 0.0% | 5 | 31 | `31.59.0.0/16`, `37.44.0.0/16`, `185.236.0.0/16`, `176.113.0.0/16` |
 | Level 3 Parent, LLC (AS3356) | 46 | 0.0% | 2 | 26 | `205.169.0.0/16`, `4.16.0.0/16` |
 | HUAWEI CLOUDS (AS136907) | 45 | 0.0% | 4 | 6 | `49.0.0.0/16`, `150.40.0.0/16`, `119.8.0.0/16`, `202.170.0.0/16` |
 | Internet Resources Management SRL (AS48955) | 45 | 0.0% | 8 | 36 | `188.214.0.0/16`, `89.40.0.0/16`, `188.213.0.0/16`, `193.176.0.0/16` |
-| Colocation America Corporation (AS21769) | 44 | 0.0% | 4 | 30 | `184.174.0.0/16`, `45.127.0.0/16`, `66.78.0.0/16`, `173.214.0.0/16` |
 | GRUPO PANAGLOBAL 15 S.A (AS264617) | 44 | 0.0% | 2 | 19 | `191.101.0.0/16`, `185.191.0.0/16` |
 | eTOP sp. z o.o. (AS20853) | 44 | 0.0% | 1 | 21 | `46.203.0.0/16` |
 | Server Galactic Private Limited (AS150423) | 44 | 0.0% | 3 | 29 | `82.108.0.0/16`, `87.82.0.0/16`, `82.119.0.0/16` |
@@ -565,71 +565,73 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Shenzhen Tencent Computer Systems Company Limited (AS45090) | 39 | 0.0% | 20 | 24 | `118.24.0.0/16`, `49.233.0.0/16`, `106.53.0.0/16`, `119.45.0.0/16` |
 | GLOBAL COMMUNICATION NETWORK LIMITED (AS152179) | 37 | 0.0% | 4 | 18 | `13.143.0.0/16`, `31.77.0.0/16`, `2.26.0.0/16`, `2.27.0.0/16` |
 | NetLab Global (AS979) | 37 | 0.0% | 2 | 2 | `154.44.0.0/16`, `64.81.0.0/16` |
-| Scloud Pte Ltd (AS142002) | 37 | 0.0% | 1 | 2 | `165.154.0.0/16` |
-| FiberPower LLC (AS214483) | 37 | 0.0% | 1 | 2 | `23.148.0.0/16` |
+| JackRabbit Wireless (AS397709) | 37 | 0.0% | 1 | 2 | `23.148.0.0/16` |
 | Fiba Cloud Operation Company, LLC (AS44382) | 36 | 0.0% | 2 | 2 | `103.83.0.0/16`, `31.40.0.0/16` |
 | Hydra Communications Ltd (AS25369) | 36 | 0.0% | 6 | 13 | `89.46.0.0/16`, `154.16.0.0/16`, `200.138.0.0/16`, `5.252.0.0/16` |
+| My Tech BZ (AS52449) | 36 | 0.0% | 1 | 16 | `170.247.0.0/16` |
+| China Mobile Communications Group Co., Ltd. (AS9808) | 36 | 0.0% | 1 | 5 | `183.204.0.0/16` |
+| Heart Internet limited (AS20738) | 36 | 0.0% | 1 | 19 | `45.38.0.0/16` |
+| Netlen Internet Hizmetleri Ltd. Sti. (AS44620) | 36 | 0.0% | 1 | 1 | `45.74.0.0/16` |
 | Microsoft Azure | 35 | 0.0% | 3 | 6 | `10.0.0.0/16`, `10.234.0.0/16`, `9.8.0.0/16` |
-| China Mobile Communications Group Co., Ltd. (AS9808) | 35 | 0.0% | 1 | 5 | `183.204.0.0/16` |
 | Leaseweb Canada Inc. (AS32613) | 35 | 0.0% | 2 | 24 | `192.175.0.0/16`, `64.188.0.0/16` |
-| LeaseWeb Netherlands B.V. (AS60781) | 34 | 0.0% | 7 | 25 | `148.135.0.0/16`, `168.199.0.0/16`, `185.226.0.0/16`, `193.25.0.0/16` |
-| IP Volume inc (AS202425) | 34 | 0.0% | 5 | 10 | `89.248.0.0/16`, `94.102.0.0/16`, `80.82.0.0/16`, `45.140.0.0/16` |
-| Netlen Internet Hizmetleri Ltd. Sti. (AS44620) | 34 | 0.0% | 1 | 1 | `45.74.0.0/16` |
 | SYN LTD (AS50077) | 33 | 0.0% | 1 | 20 | `185.135.0.0/16` |
-| My Tech BZ (AS52449) | 32 | 0.0% | 1 | 16 | `170.247.0.0/16` |
+| networksdelmanana.com (AS52485) | 32 | 0.0% | 3 | 16 | `190.123.0.0/16`, `132.255.0.0/16`, `138.122.0.0/16` |
+| PureVoltage Hosting Inc. (AS26548) | 32 | 0.0% | 8 | 19 | `185.61.0.0/16`, `146.19.0.0/16`, `77.220.0.0/16`, `93.177.0.0/16` |
 | HostRoyale Technologies Pvt Ltd (AS39486) | 32 | 0.0% | 3 | 28 | `171.22.0.0/16`, `194.116.0.0/16`, `193.42.0.0/16` |
 | UAB code200 (AS209709) | 31 | 0.0% | 1 | 15 | `185.210.0.0/16` |
+| Corporacion Dana S.A. (AS52393) | 31 | 0.0% | 1 | 13 | `186.179.0.0/16` |
 | Turk Telekom (AS9121) | 31 | 0.0% | 3 | 3 | `212.156.0.0/16`, `95.3.0.0/16`, `78.170.0.0/16` |
-| networksdelmanana.com (AS52485) | 30 | 0.0% | 3 | 14 | `190.123.0.0/16`, `132.255.0.0/16`, `138.122.0.0/16` |
-| PureVoltage Hosting Inc. (AS26548) | 29 | 0.0% | 7 | 17 | `185.61.0.0/16`, `146.19.0.0/16`, `77.220.0.0/16`, `93.177.0.0/16` |
+| IP Volume inc (AS202425) | 31 | 0.0% | 4 | 8 | `89.248.0.0/16`, `94.102.0.0/16`, `80.82.0.0/16`, `93.174.0.0/16` |
+| Blix Solutions AS (AS50304) | 29 | 0.0% | 3 | 12 | `104.250.0.0/16`, `172.102.0.0/16`, `193.138.0.0/16` |
 | British Telecommunications Limited (AS2856) | 29 | 0.0% | 4 | 17 | `151.245.0.0/16`, `31.121.0.0/16`, `217.43.0.0/16`, `31.94.0.0/16` |
+| WGIX (AS397477) | 29 | 0.0% | 2 | 11 | `193.33.0.0/16`, `46.18.0.0/16` |
 | web2objects GmbH (AS50495) | 29 | 0.0% | 4 | 22 | `45.151.0.0/16`, `194.39.0.0/16`, `77.83.0.0/16`, `194.113.0.0/16` |
 | Virtual Systems LLC (AS30860) | 29 | 0.0% | 1 | 1 | `85.137.0.0/16` |
 | Frontier Communications of America, Inc. (AS5650) | 28 | 0.0% | 15 | 15 | `207.230.0.0/16`, `45.157.0.0/16`, `47.146.0.0/16`, `47.147.0.0/16` |
 | Evoxt Sdn. Bhd. (AS149440) | 28 | 0.0% | 1 | 1 | `96.126.0.0/16` |
 | TM TECHNOLOGY SERVICES SDN. BHD. (AS4788) | 27 | 0.0% | 7 | 7 | `60.53.0.0/16`, `175.141.0.0/16`, `115.134.0.0/16`, `115.135.0.0/16` |
+| My Tec Sa (AS397044) | 27 | 0.0% | 1 | 9 | `170.231.0.0/16` |
 | UAB code200 (AS203061) | 27 | 0.0% | 1 | 19 | `189.81.0.0/16` |
 | web2objects GmbH (AS204646) | 27 | 0.0% | 3 | 19 | `45.159.0.0/16`, `45.150.0.0/16`, `45.147.0.0/16` |
 | Modat B.V. (AS209334) | 27 | 0.0% | 1 | 9 | `85.217.0.0/16` |
+| trafficforce, UAB (AS133944) | 26 | 0.0% | 5 | 22 | `45.141.0.0/16`, `138.128.0.0/16`, `209.35.0.0/16`, `207.244.0.0/16` |
 | Psychz Networks (AS40676) | 26 | 0.0% | 2 | 10 | `146.103.0.0/16`, `205.236.0.0/16` |
 | Leaseweb USA, Inc. (AS27411) | 25 | 0.0% | 1 | 16 | `46.202.0.0/16` |
 | INCUBATEC GmbH - Srl (AS34081) | 25 | 0.0% | 1 | 15 | `84.33.0.0/16` |
 | Charter Communications Inc (AS10796) | 24 | 0.0% | 15 | 22 | `76.34.0.0/16`, `76.35.0.0/16`, `24.166.0.0/16`, `24.33.0.0/16` |
 | Verizon Business (AS6167) | 24 | 0.0% | 23 | 24 | `75.214.0.0/16`, `174.199.0.0/16`, `174.208.0.0/16`, `174.229.0.0/16` |
-| WGIX (AS397477) | 24 | 0.0% | 2 | 11 | `193.33.0.0/16`, `46.18.0.0/16` |
+| Rostelecom (AS12389) | 24 | 0.0% | 17 | 22 | `78.85.0.0/16`, `188.18.0.0/16`, `188.19.0.0/16`, `85.93.0.0/16` |
 | Leaseweb USA, Inc. (AS396362) | 24 | 0.0% | 1 | 14 | `2.57.0.0/16` |
-| Deutsche Telekom AG (AS3320) | 24 | 0.0% | 21 | 22 | `87.170.0.0/16`, `91.16.0.0/16`, `93.211.0.0/16`, `217.248.0.0/16` |
 | Servers.com, Inc. (AS7979) | 23 | 0.0% | 5 | 20 | `23.109.0.0/16`, `172.84.0.0/16`, `45.85.0.0/16`, `194.5.0.0/16` |
-| Corporacion Dana S.A. (AS52393) | 23 | 0.0% | 1 | 9 | `186.179.0.0/16` |
 | Leaseweb USA, Inc. (AS396190) | 23 | 0.0% | 1 | 16 | `191.96.0.0/16` |
 | UAB Bite Lietuva (AS210906) | 23 | 0.0% | 4 | 20 | `217.69.0.0/16`, `86.38.0.0/16`, `89.116.0.0/16`, `84.46.0.0/16` |
+| Vodafone GmbH (AS3209) | 22 | 0.0% | 8 | 15 | `92.208.0.0/16`, `92.209.0.0/16`, `178.27.0.0/16`, `90.187.0.0/16` |
+| Deutsche Telekom AG (AS3320) | 22 | 0.0% | 20 | 20 | `91.16.0.0/16`, `93.211.0.0/16`, `217.248.0.0/16`, `217.254.0.0/16` |
 | SONDATECH S.A.S. (AS263812) | 21 | 0.0% | 2 | 13 | `108.165.0.0/16`, `166.0.0.0/16` |
 | Contabo GmbH (AS51167) | 21 | 0.0% | 10 | 11 | `185.187.0.0/16`, `157.173.0.0/16`, `109.205.0.0/16`, `13.140.0.0/16` |
 | RCN (AS6079) | 20 | 0.0% | 6 | 9 | `108.171.0.0/16`, `208.52.0.0/16`, `216.133.0.0/16`, `170.124.0.0/16` |
-| My Tec Sa (AS397044) | 20 | 0.0% | 1 | 5 | `170.231.0.0/16` |
-| Vodafone GmbH (AS3209) | 20 | 0.0% | 8 | 14 | `92.208.0.0/16`, `92.209.0.0/16`, `178.27.0.0/16`, `90.187.0.0/16` |
 | AIS Fibre (AS133481) | 20 | 0.0% | 4 | 7 | `27.130.0.0/16`, `184.82.0.0/16`, `49.228.0.0/16`, `58.136.0.0/16` |
-| Operadora Gredos Sl (AS51362) | 20 | 0.0% | 1 | 2 | `185.19.0.0/16` |
-| trafficforce, UAB (AS133944) | 20 | 0.0% | 4 | 16 | `45.141.0.0/16`, `209.35.0.0/16`, `207.244.0.0/16`, `43.245.0.0/16` |
 | tzulo, inc. (AS11878) | 20 | 0.0% | 1 | 3 | `23.234.0.0/16` |
 | Vodafone-panafon Hellenic Telecommunications Company SA (AS3329) | 20 | 0.0% | 10 | 19 | `62.74.0.0/16`, `79.166.0.0/16`, `5.55.0.0/16`, `78.87.0.0/16` |
 | Amarutu Technology Ltd (AS206264) | 20 | 0.0% | 1 | 1 | `87.83.0.0/16` |
 | Chinanet (AS4134) | 19 | 0.0% | 13 | 14 | `171.217.0.0/16`, `49.87.0.0/16`, `123.245.0.0/16`, `61.184.0.0/16` |
-| Rostelecom (AS12389) | 19 | 0.0% | 16 | 19 | `188.18.0.0/16`, `188.19.0.0/16`, `85.93.0.0/16`, `178.45.0.0/16` |
+| Leaseweb USA, Inc. (AS393886) | 19 | 0.0% | 1 | 14 | `148.135.0.0/16` |
 | Data Communication Business Group (AS3462) | 18 | 0.0% | 3 | 5 | `36.226.0.0/16`, `1.161.0.0/16`, `59.115.0.0/16` |
-| Hosting Ukraine LTD (AS200525) | 18 | 0.0% | 1 | 4 | `104.250.0.0/16` |
 | Space Exploration Technologies Corporation (AS14593) | 18 | 0.0% | 10 | 15 | `153.66.0.0/16`, `145.224.0.0/16`, `153.67.0.0/16`, `179.65.0.0/16` |
 | Yanoor Islam Khan (AS213186) | 18 | 0.0% | 1 | 1 | `98.142.0.0/16` |
 | Charter Communications Inc (AS11427) | 17 | 0.0% | 13 | 17 | `35.146.0.0/16`, `24.153.0.0/16`, `150.221.0.0/16`, `24.162.0.0/16` |
+| Omniline Investment s.r.o. (AS58215) | 17 | 0.0% | 1 | 2 | `93.152.0.0/16` |
 | PODOJIL CONTRACTING, S.A. (AS265671) | 16 | 0.0% | 1 | 4 | `147.78.0.0/16` |
 | NetJoin Srl (AS64445) | 16 | 0.0% | 5 | 14 | `45.83.0.0/16`, `217.198.0.0/16`, `31.193.0.0/16`, `89.43.0.0/16` |
 | Powerhouse Management, Inc. (AS22363) | 15 | 0.0% | 1 | 4 | `128.90.0.0/16` |
+| LeaseWeb Netherlands B.V. (AS60781) | 15 | 0.0% | 6 | 11 | `168.199.0.0/16`, `185.226.0.0/16`, `193.25.0.0/16`, `82.192.0.0/16` |
 | CariNet, Inc. (AS10439) | 15 | 0.0% | 1 | 5 | `71.6.0.0/16` |
 | Leaseweb Deutschland GmbH (AS28753) | 14 | 0.0% | 4 | 10 | `31.56.0.0/16`, `172.98.0.0/16`, `45.117.0.0/16`, `204.217.0.0/16` |
 | Ooredoo Q.S.C. (AS8781) | 14 | 0.0% | 7 | 14 | `89.211.0.0/16`, `78.101.0.0/16`, `37.210.0.0/16`, `176.202.0.0/16` |
+| UNINET (AS8151) | 14 | 0.0% | 9 | 9 | `187.234.0.0/16`, `189.128.0.0/16`, `189.135.0.0/16`, `189.162.0.0/16` |
+| MY-TEC S.A. (AS264658) | 14 | 0.0% | 1 | 5 | `194.247.0.0/16` |
 | Lexistar Alliance Ltd. (AS329225) | 13 | 0.0% | 1 | 11 | `102.212.0.0/16` |
 | Charter Communications, Inc (AS33363) | 13 | 0.0% | 11 | 13 | `35.145.0.0/16`, `97.97.0.0/16`, `104.136.0.0/16`, `107.144.0.0/16` |
-| UNINET (AS8151) | 13 | 0.0% | 8 | 8 | `187.234.0.0/16`, `189.128.0.0/16`, `189.135.0.0/16`, `189.162.0.0/16` |
 | FLOW (AS30689) | 13 | 0.0% | 5 | 13 | `72.27.0.0/16`, `216.10.0.0/16`, `67.230.0.0/16`, `207.204.0.0/16` |
 | Iic Rail Limited (AS213388) | 13 | 0.0% | 1 | 1 | `77.90.0.0/16` |
 | Lyse Tele (AS29695) | 13 | 0.0% | 2 | 2 | `81.167.0.0/16`, `80.203.0.0/16` |
@@ -637,37 +639,36 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Luoyang, Henan Province, P.R.China. (AS137687) | 12 | 0.0% | 1 | 4 | `123.160.0.0/16` |
 | QuickPacket, LLC (AS46261) | 12 | 0.0% | 1 | 6 | `154.29.0.0/16` |
 | Keminet SHPK (AS197706) | 12 | 0.0% | 3 | 12 | `45.67.0.0/16`, `188.68.0.0/16`, `31.171.0.0/16` |
-| MY-TEC S.A. (AS264658) | 12 | 0.0% | 1 | 4 | `194.247.0.0/16` |
 | Leaseweb USA, Inc. (AS394380) | 12 | 0.0% | 1 | 11 | `199.180.0.0/16` |
 | PT Telekomunikasi Indonesia (AS7713) | 12 | 0.0% | 3 | 3 | `36.65.0.0/16`, `36.78.0.0/16`, `36.69.0.0/16` |
 | China Unicom Guangdong IP network (AS135061) | 12 | 0.0% | 1 | 1 | `58.251.0.0/16` |
 | Virgin Media (AS5089) | 12 | 0.0% | 11 | 11 | `86.18.0.0/16`, `77.102.0.0/16`, `77.103.0.0/16`, `77.96.0.0/16` |
 | Zenlayer Inc (AS62610) | 11 | 0.0% | 5 | 8 | `128.14.0.0/16`, `98.96.0.0/16`, `199.190.0.0/16`, `66.93.0.0/16` |
-| Blix Solutions AS (AS50304) | 11 | 0.0% | 2 | 8 | `172.102.0.0/16`, `193.138.0.0/16` |
-| Comcast Cable Communications, LLC (AS7015) | 11 | 0.0% | 5 | 9 | `94.154.0.0/16`, `198.145.0.0/16`, `185.52.0.0/16`, `31.132.0.0/16` |
+| GSL Networks Pty LTD (AS137409) | 11 | 0.0% | 7 | 10 | `187.15.0.0/16`, `203.25.0.0/16`, `14.102.0.0/16`, `147.90.0.0/16` |
 | Orange Polska Spolka Akcyjna (AS5617) | 11 | 0.0% | 3 | 4 | `83.24.0.0/16`, `83.27.0.0/16`, `80.55.0.0/16` |
 | Charter Communications Inc (AS20001) | 10 | 0.0% | 8 | 10 | `76.94.0.0/16`, `104.172.0.0/16`, `165.162.0.0/16`, `172.114.0.0/16` |
 | Rackspace.com Sydney (AS58683) | 10 | 0.0% | 1 | 3 | `119.9.0.0/16` |
+| Wind Tre S.p.A. (AS1267) | 10 | 0.0% | 7 | 8 | `151.56.0.0/16`, `151.14.0.0/16`, `151.52.0.0/16`, `151.55.0.0/16` |
+| Internet Vikings International AB (AS51747) | 10 | 0.0% | 6 | 10 | `192.36.0.0/16`, `193.182.0.0/16`, `80.248.0.0/16`, `151.248.0.0/16` |
 | ISPCONNECTED CORP (AS398712) | 10 | 0.0% | 1 | 4 | `190.111.0.0/16` |
-| Wind Tre S.p.A. (AS1267) | 9 | 0.0% | 6 | 7 | `151.56.0.0/16`, `151.14.0.0/16`, `151.52.0.0/16`, `151.55.0.0/16` |
 | Reliance Jio Infocomm Limited (AS55836) | 9 | 0.0% | 5 | 8 | `152.59.0.0/16`, `152.58.0.0/16`, `49.36.0.0/16`, `49.37.0.0/16` |
-| Glesys Sweden AB (AS42708) | 9 | 0.0% | 6 | 8 | `178.73.0.0/16`, `193.182.0.0/16`, `85.203.0.0/16`, `194.14.0.0/16` |
 | NJ IX (AS53856) | 9 | 0.0% | 1 | 5 | `94.131.0.0/16` |
+| Palestine Telecommunications Company (PALTEL) (AS12975) | 8 | 0.0% | 5 | 6 | `103.239.0.0/16`, `150.253.0.0/16`, `188.161.0.0/16`, `199.250.0.0/16` |
+| Digicel Jamaica (AS40786) | 8 | 0.0% | 3 | 7 | `63.143.0.0/16`, `104.244.0.0/16`, `69.160.0.0/16` |
 | China Unicom Beijing Province Network (AS4808) | 8 | 0.0% | 1 | 1 | `114.254.0.0/16` |
 | Brightspeed (AS19901) | 8 | 0.0% | 6 | 8 | `143.103.0.0/16`, `207.49.0.0/16`, `208.161.0.0/16`, `67.147.0.0/16` |
 | MEVSPACE sp. z o.o. (AS201814) | 8 | 0.0% | 1 | 1 | `149.50.0.0/16` |
-| Internet Vikings International AB (AS51747) | 8 | 0.0% | 5 | 8 | `192.36.0.0/16`, `80.248.0.0/16`, `151.248.0.0/16`, `192.71.0.0/16` |
-| Leaseweb USA, Inc. (AS393886) | 8 | 0.0% | 1 | 4 | `152.163.0.0/16` |
 | Windstream Communications LLC (AS7029) | 8 | 0.0% | 8 | 8 | `166.82.0.0/16`, `173.190.0.0/16`, `223.29.0.0/16`, `40.138.0.0/16` |
 | Claro NXT Telecomunicacoes Ltda (AS28573) | 8 | 0.0% | 5 | 5 | `177.193.0.0/16`, `189.123.0.0/16`, `189.6.0.0/16`, `186.207.0.0/16` |
 | CORPORACION NACIONAL DE TELECOMUNICACIONES - CNT EP (AS28006) | 8 | 0.0% | 6 | 7 | `181.112.0.0/16`, `181.211.0.0/16`, `181.113.0.0/16`, `186.46.0.0/16` |
 | TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V. (AS17072) | 8 | 0.0% | 4 | 5 | `187.189.0.0/16`, `187.190.0.0/16`, `187.188.0.0/16`, `189.203.0.0/16` |
+| Telefonica Germany (AS6805) | 8 | 0.0% | 7 | 8 | `2.214.0.0/16`, `2.209.0.0/16`, `2.212.0.0/16`, `46.114.0.0/16` |
 | ASN for TIANJIN Provincial Net of CT (AS17638) | 8 | 0.0% | 2 | 3 | `221.238.0.0/16`, `221.239.0.0/16` |
-| Palestine Telecommunications Company (PALTEL) (AS12975) | 7 | 0.0% | 4 | 5 | `103.239.0.0/16`, `150.253.0.0/16`, `188.161.0.0/16`, `212.14.0.0/16` |
-| Bouygues Telecom SA (AS5410) | 7 | 0.0% | 6 | 7 | `176.189.0.0/16`, `128.78.0.0/16`, `176.174.0.0/16`, `5.49.0.0/16` |
+| Philippine Long Distance Telephone Company (AS9299) | 7 | 0.0% | 5 | 5 | `119.93.0.0/16`, `112.204.0.0/16`, `112.208.0.0/16`, `112.209.0.0/16` |
 | Google Fiber Inc. (AS16591) | 7 | 0.0% | 5 | 7 | `136.33.0.0/16`, `136.38.0.0/16`, `136.34.0.0/16`, `136.53.0.0/16` |
-| GSL Networks Pty LTD (AS137409) | 7 | 0.0% | 6 | 7 | `203.25.0.0/16`, `14.102.0.0/16`, `147.90.0.0/16`, `217.145.0.0/16` |
+| Glesys Sweden AB (AS42708) | 7 | 0.0% | 5 | 6 | `178.73.0.0/16`, `85.203.0.0/16`, `194.14.0.0/16`, `194.68.0.0/16` |
 | Telefonica de Argentina (AS22927) | 7 | 0.0% | 5 | 6 | `181.20.0.0/16`, `201.177.0.0/16`, `179.41.0.0/16`, `186.128.0.0/16` |
+| SOCIEDAD BUENA HOSTING, S.A. (AS263735) | 7 | 0.0% | 1 | 4 | `181.177.0.0/16` |
 | Ryamer, LLC (AS400587) | 7 | 0.0% | 1 | 1 | `192.197.0.0/16` |
 | UAB Baltnetos komunikacijos (AS213772) | 7 | 0.0% | 1 | 6 | `193.187.0.0/16` |
 | PP Poisk-Lugansk (AS29576) | 7 | 0.0% | 1 | 5 | `194.146.0.0/16` |
@@ -680,21 +681,21 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Heymman Servers Corporation (AS62164) | 7 | 0.0% | 1 | 1 | `96.62.0.0/16` |
 | GoDaddy.com, LLC (AS26496) | 7 | 0.0% | 1 | 1 | `97.74.0.0/16` |
 | Zenlayer Inc (AS21859) | 6 | 0.0% | 1 | 4 | `109.105.0.0/16` |
-| Philippine Long Distance Telephone Company (AS9299) | 6 | 0.0% | 4 | 4 | `119.93.0.0/16`, `112.208.0.0/16`, `112.209.0.0/16`, `49.146.0.0/16` |
 | China Unicom Shanghai network (AS17621) | 6 | 0.0% | 2 | 2 | `139.226.0.0/16`, `113.31.0.0/16` |
 | DZCRD Networks Ltd (AS132817) | 6 | 0.0% | 2 | 5 | `119.42.0.0/16`, `45.252.0.0/16` |
+| Bouygues Telecom SA (AS5410) | 6 | 0.0% | 6 | 6 | `128.78.0.0/16`, `128.79.0.0/16`, `176.174.0.0/16`, `5.49.0.0/16` |
 | SAKURA Internet Inc. (AS7684) | 6 | 0.0% | 1 | 1 | `133.242.0.0/16` |
 | Sia Nano IT (AS43513) | 6 | 0.0% | 1 | 6 | `150.107.0.0/16` |
 | ASLINE LIMITED (AS137951) | 6 | 0.0% | 1 | 1 | `168.76.0.0/16` |
 | CenturyLink Communications, LLC (AS209) | 6 | 0.0% | 6 | 6 | `174.16.0.0/16`, `184.98.0.0/16`, `67.0.0.0/16`, `67.7.0.0/16` |
 | Leaseweb USA, Inc. (AS7203) | 6 | 0.0% | 1 | 5 | `179.61.0.0/16` |
-| SOCIEDAD BUENA HOSTING, S.A. (AS263735) | 6 | 0.0% | 1 | 4 | `181.177.0.0/16` |
-| Telefonica Germany (AS6805) | 6 | 0.0% | 6 | 6 | `2.209.0.0/16`, `2.214.0.0/16`, `46.114.0.0/16`, `78.51.0.0/16` |
-| High Speed For Internet Services L.L.C (AS216472) | 6 | 0.0% | 3 | 4 | `45.149.0.0/16`, `201.4.0.0/16`, `201.7.0.0/16` |
+| Comcast Cable Communications, LLC (AS7015) | 6 | 0.0% | 4 | 5 | `198.145.0.0/16`, `185.52.0.0/16`, `31.132.0.0/16`, `92.249.0.0/16` |
 | Turing Group Limited (AS140869) | 6 | 0.0% | 1 | 1 | `204.194.0.0/16` |
 | TIM (AS3269) | 6 | 0.0% | 5 | 5 | `79.52.0.0/16`, `212.171.0.0/16`, `5.11.0.0/16`, `79.29.0.0/16` |
+| Intersvyaz-2 JSC (AS8369) | 6 | 0.0% | 3 | 4 | `77.222.0.0/16`, `31.207.0.0/16`, `5.79.0.0/16` |
 | Societe Francaise Du Radiotelephone - SFR SA (AS15557) | 6 | 0.0% | 6 | 6 | `37.66.0.0/16`, `37.69.0.0/16`, `79.86.0.0/16`, `81.65.0.0/16` |
-| Digicel Jamaica (AS33576) | 6 | 0.0% | 1 | 5 | `63.143.0.0/16` |
+| MTS PJSC (AS8580) | 6 | 0.0% | 1 | 4 | `5.227.0.0/16` |
+| Charter Communications Inc (AS11351) | 6 | 0.0% | 5 | 6 | `67.241.0.0/16`, `66.24.0.0/16`, `67.240.0.0/16`, `67.251.0.0/16` |
 | Fastweb (AS30722) | 5 | 0.0% | 5 | 5 | `109.116.0.0/16`, `130.25.0.0/16`, `2.44.0.0/16`, `5.88.0.0/16` |
 | OTEnet S.A. (AS29247) | 5 | 0.0% | 2 | 5 | `109.178.0.0/16`, `31.152.0.0/16` |
 | Cincinnati Bell Telephone Company LLC (AS6181) | 5 | 0.0% | 5 | 5 | `131.241.0.0/16`, `192.24.0.0/16`, `208.102.0.0/16`, `74.215.0.0/16` |
@@ -704,14 +705,14 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | INTEGRATEL PERU S.A.A. (AS6147) | 5 | 0.0% | 3 | 3 | `181.64.0.0/16`, `181.65.0.0/16`, `190.234.0.0/16` |
 | JSC Selectel (AS49505) | 5 | 0.0% | 3 | 3 | `91.206.0.0/16`, `188.124.0.0/16`, `188.246.0.0/16` |
 | Southern New England Telephone Company and SNET America, Inc. (AS46690) | 5 | 0.0% | 3 | 5 | `32.220.0.0/16`, `32.216.0.0/16`, `32.221.0.0/16` |
-| Charter Communications Inc (AS11351) | 5 | 0.0% | 4 | 5 | `67.241.0.0/16`, `66.24.0.0/16`, `67.240.0.0/16`, `76.180.0.0/16` |
 | Servicos De Comunicacoes E Multimedia S.A. (AS3243) | 5 | 0.0% | 3 | 4 | `82.155.0.0/16`, `85.247.0.0/16`, `85.245.0.0/16` |
 | 1&1 Versatel GmbH (AS8881) | 5 | 0.0% | 3 | 3 | `89.245.0.0/16`, `89.247.0.0/16`, `89.246.0.0/16` |
 | Cjsc Saima Telecom (AS29061) | 5 | 0.0% | 1 | 4 | `92.62.0.0/16` |
+| Delta-Net LLC (AS48279) | 5 | 0.0% | 1 | 4 | `94.154.0.0/16` |
 | Cyber Internet Services (Pvt) Ltd. (AS9541) | 4 | 0.0% | 3 | 3 | `101.53.0.0/16`, `43.242.0.0/16`, `72.255.0.0/16` |
 | Bharti Airtel Ltd., Telemedia Services (AS24560) | 4 | 0.0% | 4 | 4 | `106.219.0.0/16`, `122.161.0.0/16`, `122.176.0.0/16`, `223.190.0.0/16` |
+| TekSavvy Solutions, Inc. (AS5645) | 4 | 0.0% | 2 | 3 | `107.190.0.0/16`, `192.0.0.0/16` |
 | INEA sp. z o.o. (AS13110) | 4 | 0.0% | 2 | 2 | `77.65.0.0/16`, `109.173.0.0/16` |
-| Globe Telecoms (AS4775) | 4 | 0.0% | 3 | 4 | `138.84.0.0/16`, `110.54.0.0/16`, `112.198.0.0/16` |
 | FPT Telecom Company (AS18403) | 4 | 0.0% | 4 | 4 | `113.22.0.0/16`, `118.71.0.0/16`, `42.114.0.0/16`, `42.116.0.0/16` |
 | National Internet Backbone (AS9829) | 4 | 0.0% | 4 | 4 | `117.194.0.0/16`, `117.202.0.0/16`, `117.235.0.0/16`, `117.244.0.0/16` |
 | Cogetel Online, Cambodia, ISP (AS23673) | 4 | 0.0% | 3 | 3 | `202.62.0.0/16`, `124.248.0.0/16`, `203.189.0.0/16` |
@@ -721,7 +722,6 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Breezeline (AS11776) | 4 | 0.0% | 3 | 4 | `23.245.0.0/16`, `146.168.0.0/16`, `23.244.0.0/16` |
 | Medianet Invest Ae (AS200736) | 4 | 0.0% | 2 | 3 | `149.107.0.0/16`, `154.57.0.0/16` |
 | Tele2 SWIPnet (AS1257) | 4 | 0.0% | 4 | 4 | `150.241.0.0/16`, `151.177.0.0/16`, `83.250.0.0/16`, `83.251.0.0/16` |
-| Consumer Internet Cooperative PG-19 (AS60246) | 4 | 0.0% | 3 | 4 | `92.118.0.0/16`, `151.0.0.0/16`, `95.174.0.0/16` |
 | H4Y Technologies LLC (AS397373) | 4 | 0.0% | 2 | 4 | `154.30.0.0/16`, `192.154.0.0/16` |
 | netcup GmbH (AS197540) | 4 | 0.0% | 2 | 2 | `159.195.0.0/16`, `185.16.0.0/16` |
 | Desktop Sigmanet Comunicacao Multimidia SA (AS28649) | 4 | 0.0% | 2 | 3 | `168.196.0.0/16`, `201.33.0.0/16` |
@@ -737,24 +737,26 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | TODAS LAS REDES SA (AS264850) | 4 | 0.0% | 1 | 3 | `200.10.0.0/16` |
 | Metronet (AS30600) | 4 | 0.0% | 2 | 4 | `46.110.0.0/16`, `209.173.0.0/16` |
 | Vodafone Qatar P.Q.S.C (AS48728) | 4 | 0.0% | 2 | 4 | `212.70.0.0/16`, `37.186.0.0/16` |
-| Spetsnet LLC (AS44019) | 4 | 0.0% | 1 | 2 | `31.128.0.0/16` |
+| Private Joint Stock Company datagroup (AS31520) | 4 | 0.0% | 1 | 2 | `31.128.0.0/16` |
 | Play (AS39603) | 4 | 0.0% | 2 | 2 | `31.175.0.0/16`, `46.113.0.0/16` |
 | HostRoyale Technologies Pvt Ltd (AS44144) | 4 | 0.0% | 3 | 4 | `84.247.0.0/16`, `31.223.0.0/16`, `45.12.0.0/16` |
-| IPTVTEL COMUNICACIONES S DE RL DE CV (AS265574) | 4 | 0.0% | 1 | 2 | `45.174.0.0/16` |
+| Doornet sa de cv (AS28433) | 4 | 0.0% | 1 | 2 | `45.174.0.0/16` |
 | Optimum (AS19108) | 4 | 0.0% | 4 | 4 | `47.217.0.0/16`, `47.218.0.0/16`, `47.222.0.0/16`, `72.47.0.0/16` |
 | Pilot Fiber, Inc. (AS46450) | 4 | 0.0% | 1 | 1 | `64.204.0.0/16` |
 | VeriSign Infrastructure & Operations (AS11840) | 4 | 0.0% | 1 | 1 | `72.13.0.0/16` |
-| Vectra S.A. (AS29314) | 4 | 0.0% | 1 | 2 | `77.222.0.0/16` |
 | kabelplus GmbH (AS8339) | 4 | 0.0% | 1 | 1 | `81.217.0.0/16` |
+| Digi Romania S.A. (AS8708) | 4 | 0.0% | 3 | 3 | `82.78.0.0/16`, `86.122.0.0/16`, `86.124.0.0/16` |
+| Orange (AS3215) | 4 | 0.0% | 4 | 4 | `83.115.0.0/16`, `83.198.0.0/16`, `90.104.0.0/16`, `90.86.0.0/16` |
 | Vodafone Limited (AS5378) | 4 | 0.0% | 4 | 4 | `84.64.0.0/16`, `84.68.0.0/16`, `84.69.0.0/16`, `84.70.0.0/16` |
 | WS Telecom Inc (AS213541) | 4 | 0.0% | 1 | 1 | `85.28.0.0/16` |
 | Black HOST Ltd (AS12989) | 4 | 0.0% | 1 | 1 | `86.54.0.0/16` |
 | Elisa Eesti AS (AS2586) | 4 | 0.0% | 1 | 1 | `94.246.0.0/16` |
 | Telstra Limited (AS1221) | 3 | 0.0% | 2 | 3 | `101.165.0.0/16`, `124.184.0.0/16` |
 | Adeo Datacenter ApS (AS202914) | 3 | 0.0% | 1 | 3 | `103.37.0.0/16` |
-| Sky Broadband Pvt. Ltd (AS136908) | 3 | 0.0% | 1 | 2 | `103.96.0.0/16` |
+| Freshtel Group SDN BHD (AS135277) | 3 | 0.0% | 1 | 2 | `103.96.0.0/16` |
 | Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM (AS36903) | 3 | 0.0% | 3 | 3 | `105.156.0.0/16`, `196.89.0.0/16`, `41.141.0.0/16` |
-| TekSavvy Solutions, Inc. (AS5645) | 3 | 0.0% | 1 | 2 | `107.190.0.0/16` |
+| Globe Telecom Inc. (AS132199) | 3 | 0.0% | 2 | 3 | `138.84.0.0/16`, `120.28.0.0/16` |
+| Spark New Zealand Trading Ltd. (AS4771) | 3 | 0.0% | 2 | 3 | `122.59.0.0/16`, `122.58.0.0/16` |
 | Google LLC (AS36040) | 3 | 0.0% | 1 | 2 | `136.22.0.0/16` |
 | Hong Kong Broadband Network Ltd. (AS9269) | 3 | 0.0% | 3 | 3 | `138.19.0.0/16`, `58.176.0.0/16`, `59.188.0.0/16` |
 | IT7 Networks Inc (AS25820) | 3 | 0.0% | 1 | 1 | `144.34.0.0/16` |
@@ -764,6 +766,7 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Ezee Fiber (AS35847) | 3 | 0.0% | 1 | 3 | `170.203.0.0/16` |
 | China Telecom (AS138169) | 3 | 0.0% | 1 | 1 | `171.111.0.0/16` |
 | Mediacom Communications Corp (AS30036) | 3 | 0.0% | 3 | 3 | `173.19.0.0/16`, `50.81.0.0/16`, `50.82.0.0/16` |
+| Rogers Communications Canada Inc. (AS812) | 3 | 0.0% | 2 | 2 | `173.32.0.0/16`, `173.35.0.0/16` |
 | Owl Limited (AS43357) | 3 | 0.0% | 1 | 1 | `176.119.0.0/16` |
 | DTEL TELECOM (AS263073) | 3 | 0.0% | 1 | 1 | `177.200.0.0/16` |
 | GLBB Japan KK (AS55900) | 3 | 0.0% | 3 | 3 | `180.131.0.0/16`, `202.171.0.0/16`, `27.0.0.0/16` |
@@ -774,28 +777,28 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Administracion Nacional de Telecomunicaciones (AS6057) | 3 | 0.0% | 2 | 2 | `186.48.0.0/16`, `186.53.0.0/16` |
 | DB3 SERVICOS DE TELECOMUNICACOES S.A (AS28598) | 3 | 0.0% | 3 | 3 | `187.120.0.0/16`, `201.20.0.0/16`, `45.179.0.0/16` |
 | Hostinger Operations UAB (AS47583) | 3 | 0.0% | 2 | 2 | `45.13.0.0/16`, `187.124.0.0/16` |
-| PacketHub S.A. (AS136787) | 3 | 0.0% | 1 | 2 | `187.15.0.0/16` |
 | Kyivstar PJSC (AS15895) | 3 | 0.0% | 1 | 1 | `188.163.0.0/16` |
 | Magyar Telekom Plc. (AS5483) | 3 | 0.0% | 2 | 2 | `195.228.0.0/16`, `188.6.0.0/16` |
 | UNE EPM TELECOMUNICACIONES S.A. (AS13489) | 3 | 0.0% | 2 | 2 | `191.95.0.0/16`, `190.71.0.0/16` |
 | TELEFONICA BRASIL S.A (AS27699) | 3 | 0.0% | 3 | 3 | `191.255.0.0/16`, `201.69.0.0/16`, `201.92.0.0/16` |
 | Realcloud OU (AS206804) | 3 | 0.0% | 1 | 1 | `192.159.0.0/16` |
 | ONYPHE SAS (AS213412) | 3 | 0.0% | 3 | 3 | `195.184.0.0/16`, `91.230.0.0/16`, `91.231.0.0/16` |
+| ALLREDE TELECOM LTDA (AS273683) | 3 | 0.0% | 2 | 3 | `45.233.0.0/16`, `201.87.0.0/16` |
 | Shenandoah Cable Television LLC (AS4922) | 3 | 0.0% | 1 | 2 | `204.111.0.0/16` |
 | Vivacom Bulgaria EAD (AS8866) | 3 | 0.0% | 2 | 2 | `212.25.0.0/16`, `87.126.0.0/16` |
 | Uzbektelekom Joint Stock Company (AS8193) | 3 | 0.0% | 2 | 2 | `213.230.0.0/16`, `84.54.0.0/16` |
-| JBN telephone Co Inc. (AS394285) | 3 | 0.0% | 1 | 2 | `23.88.0.0/16` |
-| CABLE ONE, INC. (AS11492) | 3 | 0.0% | 2 | 3 | `72.51.0.0/16`, `24.142.0.0/16` |
+| Cogeco Connexion Inc. (AS7992) | 3 | 0.0% | 3 | 3 | `24.57.0.0/16`, `72.38.0.0/16`, `72.39.0.0/16` |
 | Link3 Technologies Ltd. (AS23688) | 3 | 0.0% | 1 | 2 | `27.147.0.0/16` |
 | AltusHost B.V. (AS51430) | 3 | 0.0% | 2 | 2 | `37.46.0.0/16`, `79.142.0.0/16` |
 | JSC Ukrtelecom (AS6849) | 3 | 0.0% | 2 | 2 | `46.201.0.0/16`, `37.55.0.0/16` |
 | NETCOM PLUS, C.A (AS269749) | 3 | 0.0% | 1 | 3 | `38.183.0.0/16` |
 | Internetport Sweden AB (AS49770) | 3 | 0.0% | 1 | 3 | `38.225.0.0/16` |
-| MTS PJSC (AS8580) | 3 | 0.0% | 1 | 3 | `5.227.0.0/16` |
+| Sibirskie Seti Ltd. (AS34757) | 3 | 0.0% | 2 | 3 | `5.44.0.0/16`, `89.189.0.0/16` |
 | DELTA Fiber Nederland B.V. (AS15435) | 3 | 0.0% | 1 | 1 | `62.45.0.0/16` |
+| POST Luxembourg (AS6661) | 3 | 0.0% | 2 | 3 | `83.99.0.0/16`, `78.141.0.0/16` |
 | IONOS SE (AS8560) | 3 | 0.0% | 1 | 2 | `82.223.0.0/16` |
-| Digi Romania S.A. (AS8708) | 3 | 0.0% | 2 | 2 | `82.78.0.0/16`, `86.124.0.0/16` |
-| Orange (AS3215) | 3 | 0.0% | 3 | 3 | `83.198.0.0/16`, `90.104.0.0/16`, `90.86.0.0/16` |
+| Free SAS (AS12322) | 3 | 0.0% | 3 | 3 | `82.230.0.0/16`, `88.181.0.0/16`, `88.189.0.0/16` |
+| Play (AS9141) | 3 | 0.0% | 1 | 2 | `83.175.0.0/16` |
 | NOS Madeira Comunicacoes, S.A. (AS15457) | 3 | 0.0% | 1 | 1 | `89.109.0.0/16` |
 | Sky UK Limited (AS5607) | 3 | 0.0% | 3 | 3 | `90.194.0.0/16`, `90.195.0.0/16`, `94.2.0.0/16` |
 | HKT Limited (AS4760) | 2 | 0.0% | 2 | 2 | `1.36.0.0/16`, `218.103.0.0/16` |
@@ -803,7 +806,7 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | SOCIETE NATIONALE DES TELECOMMUNICATIONS (Tunisie Telecom) (AS327934) | 2 | 0.0% | 1 | 1 | `102.152.0.0/16` |
 | Airtel Networks Kenya Limited (AS36926) | 2 | 0.0% | 2 | 2 | `102.216.0.0/16`, `154.79.0.0/16` |
 | Chittagong multi channel limited, (AS137029) | 2 | 0.0% | 1 | 1 | `103.102.0.0/16` |
-| Kwikzo Telecomm Pvt Ltd (AS137114) | 2 | 0.0% | 1 | 2 | `103.111.0.0/16` |
+| PT Cyberindo Aditama (AS4787) | 2 | 0.0% | 1 | 2 | `103.111.0.0/16` |
 | Antaranga Dot Com Ltd (AS132298) | 2 | 0.0% | 2 | 2 | `103.133.0.0/16`, `103.135.0.0/16` |
 | Smart Online (AS139813) | 2 | 0.0% | 1 | 1 | `103.145.0.0/16` |
 | Varendra IT (AS151391) | 2 | 0.0% | 1 | 1 | `103.150.0.0/16` |
@@ -812,8 +815,8 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | WISH NET PRIVATE LIMITED (AS45775) | 2 | 0.0% | 2 | 2 | `103.219.0.0/16`, `103.42.0.0/16` |
 | Comilla Online (AS133443) | 2 | 0.0% | 1 | 1 | `103.229.0.0/16` |
 | Beijing Qihu Technology Company Limited (AS55992) | 2 | 0.0% | 1 | 2 | `104.192.0.0/16` |
-| Digicel Jamaica (AS40786) | 2 | 0.0% | 2 | 2 | `104.244.0.0/16`, `69.160.0.0/16` |
 | Vodafone Ireland Limited (AS15502) | 2 | 0.0% | 1 | 1 | `109.79.0.0/16` |
+| Globe Telecoms (AS4775) | 2 | 0.0% | 2 | 2 | `110.54.0.0/16`, `112.198.0.0/16` |
 | BIZNET NETWORKS (AS17451) | 2 | 0.0% | 2 | 2 | `112.78.0.0/16`, `45.126.0.0/16` |
 | Rangs Nilu Square, 5th Floor, House 75, Road 5/A, Dhanmondi R/A, Dhaka 1209 (AS7565) | 2 | 0.0% | 1 | 1 | `113.11.0.0/16` |
 | ANGKOR DATA COMMUNICATION (AS38235) | 2 | 0.0% | 2 | 2 | `116.212.0.0/16`, `203.147.0.0/16` |
@@ -823,14 +826,16 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Converge ICT Solutions Inc. (AS17639) | 2 | 0.0% | 1 | 2 | `136.158.0.0/16` |
 | VNPT Corp (AS45899) | 2 | 0.0% | 2 | 2 | `14.168.0.0/16`, `14.232.0.0/16` |
 | KDDI CORPORATION (AS2516) | 2 | 0.0% | 1 | 1 | `14.8.0.0/16` |
+| Bell Canada (AS577) | 2 | 0.0% | 2 | 2 | `142.189.0.0/16`, `70.52.0.0/16` |
 | Giganet Comunicacoes Multimidia Ltda (AS263487) | 2 | 0.0% | 1 | 1 | `143.255.0.0/16` |
 | Saudi Telecom Company JSC (AS25019) | 2 | 0.0% | 2 | 2 | `145.82.0.0/16`, `192.7.0.0/16` |
 | British Telecommunications Limited (AS6871) | 2 | 0.0% | 2 | 2 | `147.147.0.0/16`, `31.110.0.0/16` |
 | Alestra, S. de R.L. de C.V. (AS11172) | 2 | 0.0% | 1 | 2 | `148.244.0.0/16` |
+| Consumer Internet Cooperative PG-19 (AS60246) | 2 | 0.0% | 2 | 2 | `151.0.0.0/16`, `95.174.0.0/16` |
 | Iran Telecommunication Company PJS (AS58224) | 2 | 0.0% | 2 | 2 | `151.233.0.0/16`, `2.183.0.0/16` |
 | Meriwether Lewis Electric Cooperative (AS396956) | 2 | 0.0% | 1 | 2 | `152.42.0.0/16` |
 | AFRIHOST SP (PTY) LTD (AS37611) | 2 | 0.0% | 1 | 2 | `156.155.0.0/16` |
-| CONNECT 3 (AS138548) | 2 | 0.0% | 1 | 2 | `157.15.0.0/16` |
+| PT Internusa Duta Makmur (AS150208) | 2 | 0.0% | 1 | 2 | `157.15.0.0/16` |
 | ENEL S.p.A (AS202098) | 2 | 0.0% | 1 | 1 | `158.47.0.0/16` |
 | Proton AG (AS208172) | 2 | 0.0% | 1 | 1 | `159.26.0.0/16` |
 | Performive LLC (AS46562) | 2 | 0.0% | 2 | 2 | `162.253.0.0/16`, `192.252.0.0/16` |
@@ -839,8 +844,8 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Fusiora OU (AS214693) | 2 | 0.0% | 1 | 1 | `169.128.0.0/16` |
 | Uniti Fiber Holdings Inc. (AS13760) | 2 | 0.0% | 1 | 1 | `170.249.0.0/16` |
 | Hotwire Communications (AS23089) | 2 | 0.0% | 2 | 2 | `170.250.0.0/16`, `24.238.0.0/16` |
-| Rogers Communications Canada Inc. (AS812) | 2 | 0.0% | 1 | 1 | `173.32.0.0/16` |
 | LLC Multiservice (AS52043) | 2 | 0.0% | 1 | 1 | `176.124.0.0/16` |
+| Hot-Net internet services Ltd. (AS12849) | 2 | 0.0% | 1 | 2 | `176.189.0.0/16` |
 | Superonline Iletisim Hizmetleri A.S. (AS34984) | 2 | 0.0% | 2 | 2 | `176.235.0.0/16`, `92.44.0.0/16` |
 | TELEFONICA BRASIL S.A (AS18881) | 2 | 0.0% | 1 | 1 | `177.16.0.0/16` |
 | UFINET PANAMA S.A. (AS52468) | 2 | 0.0% | 2 | 2 | `177.234.0.0/16`, `190.60.0.0/16` |
@@ -882,39 +887,40 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | 3S INF (AS37671) | 2 | 0.0% | 1 | 1 | `197.15.0.0/16` |
 | Prentiss County Electric Power Association (AS398242) | 2 | 0.0% | 1 | 1 | `198.71.0.0/16` |
 | FULLNET SOLUTIONS S.A.S. (AS271779) | 2 | 0.0% | 1 | 1 | `200.106.0.0/16` |
-| Clouvider Limited (AS62240) | 2 | 0.0% | 1 | 2 | `200.162.0.0/16` |
+| Express Technologies Ltd (AS218105) | 2 | 0.0% | 1 | 2 | `200.162.0.0/16` |
 | V tal (AS7738) | 2 | 0.0% | 1 | 1 | `200.217.0.0/16` |
 | Level 3 Parent, LLC (AS3549) | 2 | 0.0% | 1 | 1 | `200.31.0.0/16` |
 | BIA PADUA INTERNET E S.C.M. LTDA (AS262519) | 2 | 0.0% | 1 | 1 | `201.131.0.0/16` |
 | Television Internacional, S.A. de C.V. (AS11888) | 2 | 0.0% | 1 | 1 | `201.172.0.0/16` |
 | V tal (AS8167) | 2 | 0.0% | 1 | 1 | `201.25.0.0/16` |
+| High Speed For Internet Services L.L.C (AS216472) | 2 | 0.0% | 2 | 2 | `201.4.0.0/16`, `201.7.0.0/16` |
 | Internap Holding LLC (AS32475) | 2 | 0.0% | 1 | 2 | `203.55.0.0/16` |
 | SOFTECH INFOSOL PVT. LTD. (AS133680) | 2 | 0.0% | 1 | 1 | `203.76.0.0/16` |
 | CenturyLink Communications, LLC (AS3561) | 2 | 0.0% | 2 | 2 | `209.144.0.0/16`, `62.216.0.0/16` |
 | Hathway IP Over Cable Internet (AS17488) | 2 | 0.0% | 2 | 2 | `210.18.0.0/16`, `27.4.0.0/16` |
+| Telia Company AB (AS3301) | 2 | 0.0% | 1 | 2 | `213.67.0.0/16` |
 | SoftBank Corp. (AS17676) | 2 | 0.0% | 2 | 2 | `218.112.0.0/16`, `60.137.0.0/16` |
 | Sony Network Communications Inc. (AS2527) | 2 | 0.0% | 1 | 1 | `219.104.0.0/16` |
 | SK Broadband Co Ltd (AS9318) | 2 | 0.0% | 2 | 2 | `219.254.0.0/16`, `58.127.0.0/16` |
 | Vodafone Libertel B.V. (AS33915) | 2 | 0.0% | 2 | 2 | `24.132.0.0/16`, `84.41.0.0/16` |
-| Fidelity Communication International Inc. (AS11976) | 2 | 0.0% | 1 | 2 | `24.40.0.0/16` |
+| Aeneas Internet Services (AS18474) | 2 | 0.0% | 1 | 2 | `24.40.0.0/16` |
 | WorldLink Communications Pvt Ltd (AS17501) | 2 | 0.0% | 1 | 2 | `27.34.0.0/16` |
 | Wind Tre S.p.A. (AS24608) | 2 | 0.0% | 1 | 1 | `31.189.0.0/16` |
-| Intersvyaz-2 JSC (AS8369) | 2 | 0.0% | 2 | 2 | `31.207.0.0/16`, `5.79.0.0/16` |
 | HostRoyale Technologies Pvt Ltd (AS204287) | 2 | 0.0% | 2 | 2 | `31.98.0.0/16`, `86.104.0.0/16` |
 | TECNET ARGENTINA S.A. (AS263793) | 2 | 0.0% | 1 | 1 | `38.156.0.0/16` |
 | Wyyerd Group (AS54936) | 2 | 0.0% | 2 | 2 | `38.188.0.0/16`, `38.254.0.0/16` |
 | ONETECH SERVICOS DE COMUNICACAO E MULTIMIDIA LTDA (AS269501) | 2 | 0.0% | 1 | 1 | `38.43.0.0/16` |
 | GALAXY ENTERTAINMENT DE VENEZUELA, S.C.A. (AS263806) | 2 | 0.0% | 1 | 1 | `38.74.0.0/16` |
 | Gujarat Telelink Pvt Ltd (AS45916) | 2 | 0.0% | 2 | 2 | `43.241.0.0/16`, `43.250.0.0/16` |
+| CDM TELECOM (AS268554) | 2 | 0.0% | 1 | 2 | `45.163.0.0/16` |
 | GRUPO MULTICABLES DE CORTES S.R.L de C.V (AS269729) | 2 | 0.0% | 1 | 1 | `45.181.0.0/16` |
-| ALLREDE TELECOM LTDA (AS273683) | 2 | 0.0% | 1 | 2 | `45.233.0.0/16` |
 | Sino Worldwide Trading Limited (AS211443) | 2 | 0.0% | 1 | 1 | `46.151.0.0/16` |
 | LLC KomTehCentr (AS12668) | 2 | 0.0% | 1 | 2 | `46.48.0.0/16` |
+| XFERA Moviles S.A. (AS15704) | 2 | 0.0% | 1 | 2 | `46.6.0.0/16` |
 | Microplex PTY LTD (AS4804) | 2 | 0.0% | 2 | 2 | `49.182.0.0/16`, `49.188.0.0/16` |
 | Super Cell Network For Internet Services Ltd (AS201749) | 2 | 0.0% | 1 | 1 | `5.175.0.0/16` |
 | Joint stock company For (AS48642) | 2 | 0.0% | 1 | 1 | `5.199.0.0/16` |
 | Pishgaman Toseeh Ertebatat Company (Private Joint Stock) (AS49100) | 2 | 0.0% | 1 | 1 | `5.202.0.0/16` |
-| Sibirskie Seti Ltd. (AS47433) | 2 | 0.0% | 1 | 2 | `5.44.0.0/16` |
 | Dobson Technologies - Transport and Telecom Solutions, LLC (AS400666) | 2 | 0.0% | 1 | 2 | `57.138.0.0/16` |
 | OOO Post ltd (AS12494) | 2 | 0.0% | 2 | 2 | `62.76.0.0/16`, `77.75.0.0/16` |
 | PenTeleData Inc. (AS3737) | 2 | 0.0% | 2 | 2 | `64.67.0.0/16`, `70.44.0.0/16` |
@@ -923,19 +929,20 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Cable & Wireless (Barbados) Limited (AS10278) | 2 | 0.0% | 1 | 2 | `67.213.0.0/16` |
 | Shaw Communications (AS6327) | 2 | 0.0% | 2 | 2 | `68.145.0.0/16`, `68.146.0.0/16` |
 | University of Illinois (AS40387) | 2 | 0.0% | 1 | 1 | `72.36.0.0/16` |
-| Cogeco Connexion Inc. (AS7992) | 2 | 0.0% | 2 | 2 | `72.38.0.0/16`, `72.39.0.0/16` |
+| Columbus Telecommunications (Barbados) Limited (AS14813) | 2 | 0.0% | 1 | 2 | `72.51.0.0/16` |
 | Melita Limited (AS12709) | 2 | 0.0% | 1 | 1 | `77.71.0.0/16` |
+| Bezeq- THE ISRAEL TELECOMMUNICATION CORP. LTD. (AS6810) | 2 | 0.0% | 2 | 2 | `79.177.0.0/16`, `79.181.0.0/16` |
 | Lanet Network Ltd (AS49332) | 2 | 0.0% | 1 | 1 | `80.243.0.0/16` |
+| Odido Netherlands B.V. (AS50266) | 2 | 0.0% | 2 | 2 | `82.174.0.0/16`, `95.99.0.0/16` |
 | Akhtar Technologies Limited (AS207295) | 2 | 0.0% | 1 | 1 | `82.39.0.0/16` |
 | Mobile Communication Company of Iran PLC (AS197207) | 2 | 0.0% | 2 | 2 | `83.123.0.0/16`, `91.251.0.0/16` |
 | Hivelocity LLC (AS61317) | 2 | 0.0% | 1 | 1 | `83.168.0.0/16` |
-| Innsbrucker Kommunalbetriebe AG (AS31510) | 2 | 0.0% | 1 | 1 | `83.175.0.0/16` |
 | Telecomms Remainco Limited (AS13285) | 2 | 0.0% | 2 | 2 | `83.67.0.0/16`, `92.20.0.0/16` |
-| Jsc Balticom (AS24651) | 2 | 0.0% | 1 | 2 | `83.99.0.0/16` |
 | Aria Shatel PJSC (AS31549) | 2 | 0.0% | 1 | 1 | `84.241.0.0/16` |
-| Free SAS (AS12322) | 2 | 0.0% | 2 | 2 | `88.181.0.0/16`, `88.189.0.0/16` |
+| Elisa Oyj (AS719) | 2 | 0.0% | 2 | 2 | `88.113.0.0/16`, `91.156.0.0/16` |
 | PROMEDIA NOWICKI WESOLOWSKI Sp.J. (AS51944) | 2 | 0.0% | 1 | 1 | `91.227.0.0/16` |
 | Performance-Net LLC (AS209221) | 2 | 0.0% | 1 | 2 | `91.247.0.0/16` |
+| LLC Multinet-Lugan (AS209720) | 2 | 0.0% | 1 | 2 | `92.118.0.0/16` |
 | Caspian Telecom LLC (AS201167) | 2 | 0.0% | 1 | 1 | `94.20.0.0/16` |
 | Rostelecom (AS25490) | 2 | 0.0% | 1 | 1 | `94.233.0.0/16` |
 | Albanian Satellite Communications sh.p.k. (AS47394) | 2 | 0.0% | 1 | 2 | `95.107.0.0/16` |
@@ -943,6 +950,7 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | AWS | 1 | 0.0% | 1 | 1 | `100.64.0.0/16` |
 | Beijing Volcano Engine Technology Co., Ltd. (AS137718) | 1 | 0.0% | 1 | 1 | `101.126.0.0/16` |
 | PT Remala Abadi (AS38511) | 1 | 0.0% | 1 | 1 | `101.255.0.0/16` |
+| Savanna Fibre (Tanzania) Ltd (AS329530) | 1 | 0.0% | 1 | 1 | `102.205.0.0/16` |
 | HERO TELECOMS (PTY) LTD (AS328471) | 1 | 0.0% | 1 | 1 | `102.66.0.0/16` |
 | Glide Student & Residential Limited (AS42689) | 1 | 0.0% | 1 | 1 | `103.104.0.0/16` |
 | Skylink Fibernet Private Limited (AS135139) | 1 | 0.0% | 1 | 1 | `103.114.0.0/16` |
@@ -959,6 +967,7 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Business Network (AS134204) | 1 | 0.0% | 1 | 1 | `103.211.0.0/16` |
 | Pintwire Infomatics Private Limited (AS132957) | 1 | 0.0% | 1 | 1 | `103.242.0.0/16` |
 | ACE IT Networks Limited (AS58800) | 1 | 0.0% | 1 | 1 | `103.245.0.0/16` |
+| Anonet Network Private Limited (AS132116) | 1 | 0.0% | 1 | 1 | `103.248.0.0/16` |
 | Pioneer Elabs Ltd. (AS150008) | 1 | 0.0% | 1 | 1 | `103.252.0.0/16` |
 | Innovative Online Limited (AS38562) | 1 | 0.0% | 1 | 1 | `103.253.0.0/16` |
 | PT Gunung Sedayu Sentosa (AS150493) | 1 | 0.0% | 1 | 1 | `103.59.0.0/16` |
@@ -971,6 +980,7 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | FreeBit Co.,Ltd. (AS10013) | 1 | 0.0% | 1 | 1 | `110.2.0.0/16` |
 | Subisu Cablenet (Pvt) Ltd, Baluwatar, Kathmandu, Nepal (AS4007) | 1 | 0.0% | 1 | 1 | `110.34.0.0/16` |
 | National Telecom Public Company Limited (AS131090) | 1 | 0.0% | 1 | 1 | `110.77.0.0/16` |
+| PERN AS Content Servie Provider, Islamabad, Pakistan (AS45773) | 1 | 0.0% | 1 | 1 | `111.68.0.0/16` |
 | Sri Lanka Telecom Internet (AS9329) | 1 | 0.0% | 1 | 1 | `112.134.0.0/16` |
 | Binariang Berhad (AS9534) | 1 | 0.0% | 1 | 1 | `113.211.0.0/16` |
 | Tire-1 IP Transit Provider of Bangladesh (AS17806) | 1 | 0.0% | 1 | 1 | `114.130.0.0/16` |
@@ -986,11 +996,9 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Vodafone Next Generation Services Limited (AS17435) | 1 | 0.0% | 1 | 1 | `118.90.0.0/16` |
 | One New Zealand Group Limited (AS9500) | 1 | 0.0% | 1 | 1 | `118.92.0.0/16` |
 | BDCOM Online Limited (AS24122) | 1 | 0.0% | 1 | 1 | `119.40.0.0/16` |
-| Globe Telecom Inc. (AS132199) | 1 | 0.0% | 1 | 1 | `120.28.0.0/16` |
 | PT SELARAS CITRA TERABIT (AS131706) | 1 | 0.0% | 1 | 1 | `121.101.0.0/16` |
 | Oriental Cable Network Co., Ltd. (AS9812) | 1 | 0.0% | 1 | 1 | `121.76.0.0/16` |
 | OPTAGE Inc. (AS17511) | 1 | 0.0% | 1 | 1 | `121.83.0.0/16` |
-| Spark New Zealand Trading Ltd. (AS4771) | 1 | 0.0% | 1 | 1 | `122.59.0.0/16` |
 | Chubu Telecommunications Company, Inc. (AS18126) | 1 | 0.0% | 1 | 1 | `124.18.0.0/16` |
 | CoastConnect LLC (AS398754) | 1 | 0.0% | 1 | 1 | `130.250.0.0/16` |
 | Gigsouth, LLC (AS2728) | 1 | 0.0% | 1 | 1 | `131.143.0.0/16` |
@@ -1016,7 +1024,6 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Twin Lakes Telephone Cooperative Corporation (AS19331) | 1 | 0.0% | 1 | 1 | `150.252.0.0/16` |
 | Asahi Net (AS4685) | 1 | 0.0% | 1 | 1 | `150.9.0.0/16` |
 | Ellijay Telephone Company (AS25853) | 1 | 0.0% | 1 | 1 | `151.210.0.0/16` |
-| Chaos Computer Club Veranstaltungsgesellschaft mbH (AS13020) | 1 | 0.0% | 1 | 1 | `151.218.0.0/16` |
 | A1 Bulgaria EAD (AS29580) | 1 | 0.0% | 1 | 1 | `151.251.0.0/16` |
 | Telefonica Moviles del Uruguay SA (AS19422) | 1 | 0.0% | 1 | 1 | `152.156.0.0/16` |
 | netcup GmbH (AS214996) | 1 | 0.0% | 1 | 1 | `152.53.0.0/16` |
@@ -1048,9 +1055,13 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | FedEx Internet Technologies Corporation (AS7726) | 1 | 0.0% | 1 | 1 | `170.86.0.0/16` |
 | Foothills Rural Telephone Cooperative Corporation, Inc. (AS394111) | 1 | 0.0% | 1 | 1 | `172.97.0.0/16` |
 | East Central Energy (AS32990) | 1 | 0.0% | 1 | 1 | `173.250.0.0/16` |
+| Smart Broadband, Inc. (AS10139) | 1 | 0.0% | 1 | 1 | `175.158.0.0/16` |
 | PE Zinstein Hariton Vladimirovich (AS43936) | 1 | 0.0% | 1 | 1 | `176.101.0.0/16` |
+| RPC HomeNet Ltd. (AS24812) | 1 | 0.0% | 1 | 1 | `176.105.0.0/16` |
 | Telia Norge AS (AS25400) | 1 | 0.0% | 1 | 1 | `176.11.0.0/16` |
+| LLC Electron-Telecom (AS50911) | 1 | 0.0% | 1 | 1 | `176.112.0.0/16` |
 | Limited Liability Company Radio Network (AS198820) | 1 | 0.0% | 1 | 1 | `176.118.0.0/16` |
+| JSC ER-Telecom Holding (AS59713) | 1 | 0.0% | 1 | 1 | `176.214.0.0/16` |
 | Partner Communications Ltd. (AS12400) | 1 | 0.0% | 1 | 1 | `176.228.0.0/16` |
 | Telefonica De Espana S.a.u. (AS3352) | 1 | 0.0% | 1 | 1 | `176.84.0.0/16` |
 | Gigalink de Nova Friburgo Solucoes em Rede Multimi (AS28658) | 1 | 0.0% | 1 | 1 | `177.107.0.0/16` |
@@ -1061,6 +1072,7 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Mada Al-Arab General Services Company (AS51407) | 1 | 0.0% | 1 | 1 | `178.130.0.0/16` |
 | PrJSC VF UKRAINE (AS21497) | 1 | 0.0% | 1 | 1 | `178.136.0.0/16` |
 | Maximum-Net LLC (AS43139) | 1 | 0.0% | 1 | 1 | `178.158.0.0/16` |
+| Multiplay Sp. z o.o. (AS51175) | 1 | 0.0% | 1 | 1 | `178.219.0.0/16` |
 | Turkcell Iletisim Hizmetleri A.s. (AS16135) | 1 | 0.0% | 1 | 1 | `178.244.0.0/16` |
 | Orange Belgium SA (AS47377) | 1 | 0.0% | 1 | 1 | `178.51.0.0/16` |
 | Pombonet Telecomunicacoes e Informatica (AS262988) | 1 | 0.0% | 1 | 1 | `179.125.0.0/16` |
@@ -1069,6 +1081,7 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Pacifico Cable SPA. (AS27901) | 1 | 0.0% | 1 | 1 | `179.60.0.0/16` |
 | FASTNET TELECOM (AS52711) | 1 | 0.0% | 1 | 1 | `179.96.0.0/16` |
 | NTT COMMUNICATIONS INDIA NETWORK SERVICES PRIVATE LIMITED (AS17439) | 1 | 0.0% | 1 | 1 | `180.179.0.0/16` |
+| Aussie Broadband (AS4764) | 1 | 0.0% | 1 | 1 | `180.181.0.0/16` |
 | Bangladesh Telecommunications Company Limited (BTCL), Nationwide PSTN Operator and Data and  (AS45588) | 1 | 0.0% | 1 | 1 | `180.211.0.0/16` |
 | Telefonica del Sur S.A. (AS14117) | 1 | 0.0% | 1 | 1 | `181.226.0.0/16` |
 | Ei Telecom LTDA (AS267563) | 1 | 0.0% | 1 | 1 | `181.233.0.0/16` |
@@ -1124,6 +1137,7 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | TIS Dialog LLC (AS31214) | 1 | 0.0% | 1 | 1 | `194.50.0.0/16` |
 | SWAN, a.s. (AS5578) | 1 | 0.0% | 1 | 1 | `195.168.0.0/16` |
 | OOREDOO TUNISIE SA (AS37693) | 1 | 0.0% | 1 | 1 | `196.179.0.0/16` |
+| Ethio Telecom (AS24757) | 1 | 0.0% | 1 | 1 | `196.191.0.0/16` |
 | Orion Network Limited (AS41564) | 1 | 0.0% | 1 | 1 | `196.196.0.0/16` |
 | TELEKOM NETWORKS MALAWI LTD (AS36913) | 1 | 0.0% | 1 | 1 | `196.216.0.0/16` |
 | Eduardo Mondlane University (AS31960) | 1 | 0.0% | 1 | 1 | `196.3.0.0/16` |
@@ -1157,7 +1171,6 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | KATCH NETWORK INC. (AS59108) | 1 | 0.0% | 1 | 1 | `210.79.0.0/16` |
 | Kamatera Inc (AS204548) | 1 | 0.0% | 1 | 1 | `212.115.0.0/16` |
 | VIM TV LTD (AS199702) | 1 | 0.0% | 1 | 1 | `213.149.0.0/16` |
-| Telia Company AB (AS3301) | 1 | 0.0% | 1 | 1 | `213.67.0.0/16` |
 | SDN Communications (AS13576) | 1 | 0.0% | 1 | 1 | `216.106.0.0/16` |
 | BCI Mississippi Broadband,LLC (AS46687) | 1 | 0.0% | 1 | 1 | `216.119.0.0/16` |
 | Valence Technology Co. (AS50219) | 1 | 0.0% | 1 | 1 | `216.226.0.0/16` |
@@ -1172,6 +1185,7 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | CMPak Limited (AS138423) | 1 | 0.0% | 1 | 1 | `223.123.0.0/16` |
 | HGC Global Communications Limited (AS9304) | 1 | 0.0% | 1 | 1 | `223.16.0.0/16` |
 | Armstrong (AS27364) | 1 | 0.0% | 1 | 1 | `24.112.0.0/16` |
+| CABLE ONE, INC. (AS11492) | 1 | 0.0% | 1 | 1 | `24.142.0.0/16` |
 | Cable Bahamas (AS15146) | 1 | 0.0% | 1 | 1 | `24.244.0.0/16` |
 | Kazi Sazzad Hossain T/A Millennium Computers & Networking (AS134113) | 1 | 0.0% | 1 | 1 | `27.123.0.0/16` |
 | Dhaka Fiber Net Limited (AS55492) | 1 | 0.0% | 1 | 1 | `27.131.0.0/16` |
@@ -1187,6 +1201,7 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Envia Tel GmbH (AS21413) | 1 | 0.0% | 1 | 1 | `37.247.0.0/16` |
 | IPAX GmbH (AS44133) | 1 | 0.0% | 1 | 1 | `37.252.0.0/16` |
 | Aztelekom LLC (AS28787) | 1 | 0.0% | 1 | 1 | `37.61.0.0/16` |
+| Telenor A/S (AS9158) | 1 | 0.0% | 1 | 1 | `37.96.0.0/16` |
 | AMERICAN SAMOA TELECOMMUNICATIONS AUTHORITY (AS9751) | 1 | 0.0% | 1 | 1 | `38.134.0.0/16` |
 | LUCIDACLOUD LIMITED (AS139659) | 1 | 0.0% | 1 | 1 | `38.147.0.0/16` |
 | City of Westfield (Gas & Electric Light Department) (AS393856) | 1 | 0.0% | 1 | 1 | `38.172.0.0/16` |
@@ -1209,7 +1224,6 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | ARTERIA Networks Corporation (AS17506) | 1 | 0.0% | 1 | 1 | `43.235.0.0/16` |
 | Pfcloud UG (haftungsbeschrankt) (AS51396) | 1 | 0.0% | 1 | 1 | `45.144.0.0/16` |
 | Greenfiber Internet & Dienste GmbH (AS213281) | 1 | 0.0% | 1 | 1 | `45.155.0.0/16` |
-| CDM TELECOM (AS268554) | 1 | 0.0% | 1 | 1 | `45.163.0.0/16` |
 | First Telecom LTDA (AS269046) | 1 | 0.0% | 1 | 1 | `45.178.0.0/16` |
 | AVIDTEL E.U. (AS269742) | 1 | 0.0% | 1 | 1 | `45.180.0.0/16` |
 | DBUG TELECOM LTDA (AS262847) | 1 | 0.0% | 1 | 1 | `45.182.0.0/16` |
@@ -1228,7 +1242,6 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | ISP Alliance a.s. (AS47232) | 1 | 0.0% | 1 | 1 | `46.29.0.0/16` |
 | Omani Qatari Telecommunication Company SAOC (AS50010) | 1 | 0.0% | 1 | 1 | `46.40.0.0/16` |
 | Unitary enterprise A1 (AS42772) | 1 | 0.0% | 1 | 1 | `46.53.0.0/16` |
-| XFERA Moviles S.A. (AS15704) | 1 | 0.0% | 1 | 1 | `46.6.0.0/16` |
 | LG POWERCOMM (AS17858) | 1 | 0.0% | 1 | 1 | `49.173.0.0/16` |
 | GHOSTnet GmbH (AS12586) | 1 | 0.0% | 1 | 1 | `5.231.0.0/16` |
 | Maxnet Telecom, Ltd (AS16223) | 1 | 0.0% | 1 | 1 | `5.58.0.0/16` |
@@ -1253,7 +1266,6 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | JACKSON ENERGY AUTHORITY (AS53435) | 1 | 0.0% | 1 | 1 | `69.167.0.0/16` |
 | WideOpenWest Finance LLC (AS12083) | 1 | 0.0% | 1 | 1 | `69.73.0.0/16` |
 | Focus Broadband (AS33749) | 1 | 0.0% | 1 | 1 | `70.40.0.0/16` |
-| Bell Canada (AS577) | 1 | 0.0% | 1 | 1 | `70.52.0.0/16` |
 | Fidium (AS13977) | 1 | 0.0% | 1 | 1 | `70.8.0.0/16` |
 | Seaside Communications, Inc. (AS47027) | 1 | 0.0% | 1 | 1 | `71.19.0.0/16` |
 | TULAROSA COMMUNICATIONS, INC. (AS11711) | 1 | 0.0% | 1 | 1 | `72.0.0.0/16` |
@@ -1262,16 +1274,15 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Hurricane Electric LLC (AS6939) | 1 | 0.0% | 1 | 1 | `74.82.0.0/16` |
 | Fidium (AS6300) | 1 | 0.0% | 1 | 1 | `76.164.0.0/16` |
 | Vodafone Czech Republic a.s. (AS16019) | 1 | 0.0% | 1 | 1 | `77.48.0.0/16` |
-| POST Luxembourg (AS6661) | 1 | 0.0% | 1 | 1 | `78.141.0.0/16` |
 | One Albania Sh.a. (AS42313) | 1 | 0.0% | 1 | 1 | `79.106.0.0/16` |
 | Digi Spain Telecom S.A (AS57269) | 1 | 0.0% | 1 | 1 | `79.117.0.0/16` |
 | Quantum CJSC (AS12418) | 1 | 0.0% | 1 | 1 | `79.175.0.0/16` |
-| Bezeq- THE ISRAEL TELECOMMUNICATION CORP. LTD. (AS6810) | 1 | 0.0% | 1 | 1 | `79.181.0.0/16` |
 | Abissnet sh.a. (AS35047) | 1 | 0.0% | 1 | 1 | `80.91.0.0/16` |
 | Telemach Slovenija d.o.o. (AS3212) | 1 | 0.0% | 1 | 1 | `82.149.0.0/16` |
 | Etihad Salam Telecom CJSC (AS35753) | 1 | 0.0% | 1 | 1 | `82.167.0.0/16` |
-| Odido Netherlands B.V. (AS50266) | 1 | 0.0% | 1 | 1 | `82.174.0.0/16` |
 | T-Mobile Austria GmbH (AS8412) | 1 | 0.0% | 1 | 1 | `84.113.0.0/16` |
+| Vodafone Ono, S.A. (AS6739) | 1 | 0.0% | 1 | 1 | `84.120.0.0/16` |
+| UAB Bite Lietuva (AS13194) | 1 | 0.0% | 1 | 1 | `84.15.0.0/16` |
 | TTNET LLC (AS213670) | 1 | 0.0% | 1 | 1 | `85.132.0.0/16` |
 | JSC ER-Telecom Holding (AS25227) | 1 | 0.0% | 1 | 1 | `85.236.0.0/16` |
 | Andorra Telecom, S.a.u. (AS6752) | 1 | 0.0% | 1 | 1 | `85.94.0.0/16` |
@@ -1280,17 +1291,17 @@ Per-host counting covers 1,929,014 of 7,887,088 served hits (24.5%). Older logs 
 | Aire Networks Del Mediterraneo Sl Unipersonal (AS29119) | 1 | 0.0% | 1 | 1 | `88.148.0.0/16` |
 | BRSK Limited (AS51809) | 1 | 0.0% | 1 | 1 | `88.97.0.0/16` |
 | NetCologne Gesellschaft fur Telekommunikation mbH (AS8422) | 1 | 0.0% | 1 | 1 | `89.0.0.0/16` |
-| Sibirskie Seti Ltd. (AS34757) | 1 | 0.0% | 1 | 1 | `89.189.0.0/16` |
 | Davydov Vladimir Dmitrievich (AS44533) | 1 | 0.0% | 1 | 1 | `89.251.0.0/16` |
 | SWN Stadtwerke Neumuenster GmbH (AS207790) | 1 | 0.0% | 1 | 1 | `89.57.0.0/16` |
 | Charter Communications Inc (AS7843) | 1 | 0.0% | 1 | 1 | `9.236.0.0/16` |
 | Rostelecom (AS42610) | 1 | 0.0% | 1 | 1 | `90.154.0.0/16` |
 | Wemaconnect GmbH (AS198726) | 1 | 0.0% | 1 | 1 | `91.137.0.0/16` |
-| Elisa Oyj (AS719) | 1 | 0.0% | 1 | 1 | `91.156.0.0/16` |
 | Proximus NV (AS5432) | 1 | 0.0% | 1 | 1 | `91.181.0.0/16` |
 | Sergey Kus (AS207558) | 1 | 0.0% | 1 | 1 | `91.196.0.0/16` |
 | Nikita Sergienko (AS35381) | 1 | 0.0% | 1 | 1 | `91.207.0.0/16` |
+| Corbina Telecom Llc. (AS48438) | 1 | 0.0% | 1 | 1 | `91.210.0.0/16` |
 | Global Technologies of Ukraine LLC (AS61163) | 1 | 0.0% | 1 | 1 | `91.236.0.0/16` |
+| Proton AG (AS199218) | 1 | 0.0% | 1 | 1 | `93.88.0.0/16` |
 | Dontechsvyaz LLC (AS45055) | 1 | 0.0% | 1 | 1 | `93.90.0.0/16` |
 | JSC Ufanet (AS41704) | 1 | 0.0% | 1 | 1 | `94.41.0.0/16` |
 | Vodafone Portugal - Communicacoes Pessoais S.A. (AS12353) | 1 | 0.0% | 1 | 1 | `94.63.0.0/16` |
@@ -1308,10 +1319,10 @@ Same user-agent hash across many ranges usually means one operator or toolkit.
 | User agent | Hits | IPs | /16s | Owners | Mode | Requests |
 | --- | ---: | ---: | ---: | --- | --- | --- |
 | `Chrome 153 / Linux` | 1,504,336 | 10658 | 178 | Amazon.com, Inc. (AS16509), B2 Net Solutions Inc. (AS55286), | link-follower | learn, changelog, platform |
-| `facebookexternalhit/1.1 (+http://www.facebook.com/` | 686,256 | 663 | 4 | Facebook, Inc. (AS32934) | direct fetch | robots.txt |
-| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb` | 300,663 | 5647 | 44 | Alexhost S.r.l. (AS200019), Amazon.com, Inc. (AS16509), Best | direct fetch | env / secrets, config / framework dirs |
+| `facebookexternalhit/1.1 (+http://www.facebook.com/` | 697,506 | 664 | 4 | Facebook, Inc. (AS32934) | direct fetch | robots.txt |
+| `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb` | 300,681 | 5648 | 44 | Alexhost S.r.l. (AS200019), Amazon.com, Inc. (AS16509), Best | direct fetch | env / secrets, config / framework dirs |
 | `Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko;` | 174,297 | 176 | 1 | Google LLC (AS396982) | direct fetch | learn, robots.txt, docs |
-| `Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko;` | 118,319 | 82 | 1 | Google LLC (AS396982) | direct fetch | learn, robots.txt, docs |
+| `Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko;` | 119,747 | 82 | 1 | Google LLC (AS396982) | direct fetch | learn, robots.txt, docs |
 | `Chrome 120 / Windows NT 10` | 100,513 | 5985 | 79 | 1&1 Versatel GmbH (AS8881), Akamai Connected Cloud (AS63949) | direct fetch | wordpress, php shells / probes |
 | `Safari 17 / Macintosh` | 100,340 | 5895 | 18 | Cogent Communications, LLC (AS174), ColoUp (AS19084), Coloca | direct fetch | robots.txt |
 | `Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:109.0) ` | 100,124 | 5935 | 18 | Cogent Communications, LLC (AS174), ColoUp (AS19084), Coloca | direct fetch | robots.txt |
@@ -1327,15 +1338,15 @@ Same user-agent hash across many ranges usually means one operator or toolkit.
 
 | Category | Requests |  |
 | --- | ---: | --- |
-| wordpress | 2,150 | `████████████████████` |
+| wordpress | 2,165 | `████████████████████` |
 | env / secrets | 1,794 | `█████████████████` |
 | config / framework dirs | 910 | `████████` |
 | php shells / probes | 461 | `████` |
 | version control / CI | 265 | `██` |
 | backups / db dumps | 186 | `██` |
-| actuator / swagger | 175 | `██` |
+| actuator / swagger | 177 | `██` |
 
-Most requested paths: `wp-includes` (1289), `wp-content` (287), `wp-admin` (250), `.env` (212), `.git` (158), `admin` (151), `app` (147), `config` (138), `actuator` (128), `xmlrpc.php` (97), `backend` (86), `wp-login.php` (84)
+Most requested paths: `wp-includes` (1289), `wp-content` (301), `wp-admin` (250), `.env` (212), `.git` (158), `admin` (151), `app` (147), `config` (138), `actuator` (130), `xmlrpc.php` (97), `backend` (86), `wp-login.php` (84)
 
 ## Notes
 
